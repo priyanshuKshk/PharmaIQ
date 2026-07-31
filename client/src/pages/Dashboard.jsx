@@ -1,44 +1,108 @@
-import { useEffect, useState } from "react";
-
+import Sidebar from "../components/layout/Sidebar";
+import Header from "../components/layout/Header";
+import KPICard from "../components/dashboard/KPICard";
+import {
+  DollarSign,
+  Package,
+  Pill,
+  MapPinned,
+} from "lucide-react";
 import api from "../services/api";
-
-import KPI from "../components/KPI";
-
-function Dashboard() {
-
+import ChartCard from "../components/dashboard/ChartCard";
+import RevenueChart from "../components/dashboard/RevenueChart";
+import RegionChart from "../components/dashboard/RegionChart";
+import MedicineChart from "../components/dashboard/MedicineChart";
+import { useEffect, useState } from "react";
+export default function Dashboard() {
     const [data, setData] = useState(null);
-
     useEffect(() => {
+  api.get("/analytics")
+    .then((res) => setData(res.data))
+    .catch(console.error);
+}, []);
+if (!data) {
+  return (
+    <div className="flex items-center justify-center h-screen bg-slate-950 text-white">
+      Loading...
+    </div>
+  );
+}
+  return (
+    <div className="flex bg-slate-950">
 
-        api.get("/analytics")
-            .then(res => setData(res.data))
-            .catch(console.error);
+      <Sidebar />
 
-    }, []);
+      <div className="flex-1">
 
-    if (!data) {
+        <Header />
 
-        return <h2 className="p-10">Loading...</h2>;
+        <main className="p-8 bg-slate-950 min-h-screen">
 
-    }
+    <h1 className="text-4xl font-bold text-white">
+        PharmaIQ Dashboard
+    </h1>
 
-    return (
-    <div className="min-h-screen bg-gray-100 p-8">
+    <p className="text-slate-400 mt-2">
+        Enterprise Pharmaceutical Analytics Platform
+    </p>
 
-        <h1 className="text-4xl font-bold mb-8 text-center">
-            PharmaIQ Dashboard
-        </h1>
+    <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mt-10">
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <KPI title="Revenue" value={`₹${data.summary.total_revenue.toLocaleString()}`} />
-            <KPI title="Units Sold" value={data.summary.total_units.toLocaleString()} />
-            <KPI title="Top Medicine" value={data.summary.top_medicine} />
-            <KPI title="Top Region" value={data.summary.top_region} />
+        <KPICard
+    title="Total Revenue"
+    value={`₹${data.summary.total_revenue.toLocaleString()}`}
+    icon={DollarSign}
+    color="bg-blue-600"
+    change="+12.4%"
+/>
+
+<KPICard
+    title="Units Sold"
+    value={data.summary.total_units}
+    icon={Package}
+    color="bg-emerald-600"
+    change="+8.7%"
+/>
+
+<KPICard
+    title="Top Medicine"
+    value={data.summary.top_medicine}
+    icon={Pill}
+    color="bg-violet-600"
+    change="+15%"
+/>
+
+<KPICard
+    title="Top Region"
+    value={data.summary.top_region}
+    icon={MapPinned}
+    color="bg-orange-500"
+    change="+9%"
+/>
         </div>
 
+<div className="grid grid-cols-1 xl:grid-cols-2 gap-6 mt-6">
+
+<ChartCard title="Revenue Trend">
+  <RevenueChart data={data.monthly_sales} />
+</ChartCard>
+
+<ChartCard title="Region Performance">
+  <RegionChart data={data.region_sales} />
+</ChartCard>
+
+<ChartCard title="Medicine Distribution">
+  <MedicineChart data={data.medicine_sales} />
+</ChartCard>
+
+
+
     </div>
-)
 
+</main>
+
+      </div>
+
+    </div>
+  );
 }
-
-export default Dashboard;
