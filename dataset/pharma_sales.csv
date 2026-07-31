@@ -1,0 +1,9 @@
+Invoice_ID,Date,Region,State,Sales_Representative,Hospital,Medicine,Category,Units_Sold,Unit_Price
+INV001,2026-01-05,North,Delhi,Rahul,AIIMS,Paracetamol,Pain Relief,120,25
+INV002,2026-01-06,West,Mumbai,Priya,Apollo,Azithromycin,Antibiotic,90,180
+INV003,2026-01-08,South,Bangalore,Amit,Fortis,Cetirizine,Allergy,150,35
+INV004,2026-01-09,East,Kolkata,Neha,Medica,Metformin,Diabetes,80,220
+INV005,2026-01-10,North,Delhi,Rahul,Max Hospital,Amoxicillin,Antibiotic,100,160
+INV006,2026-01-12,West,Pune,Arjun,Ruby Hall,Paracetamol,Pain Relief,200,25
+INV007,2026-01-15,South,Chennai,Sneha,Apollo,Metformin,Diabetes,110,220
+INV008,2026-01-18,East,Bhubaneswar,Rohan,AMRI,Cetirizine,Allergy,140,35
