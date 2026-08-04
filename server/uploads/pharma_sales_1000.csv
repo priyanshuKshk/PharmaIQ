@@ -1,0 +1,1001 @@
+Invoice_ID,Date,Region,State,Sales_Representative,Hospital,Medicine,Category,Units_Sold,Unit_Price,Discount_%
+INV00001,2025-09-15,North,Haryana,Priya,AIIMS,Pantoprazole,Gastro,239,12,10
+INV00002,2025-08-04,Central,Uttar Pradesh,Rohit,Rainbow,Insulin,Diabetes,71,65,0
+INV00003,2025-02-26,Central,Chhattisgarh,Priya,Rainbow,Paracetamol,Pain Relief,12,6,8
+INV00004,2025-07-23,East,Odisha,Neha,Manipal,Amoxicillin,Antibiotic,216,18,8
+INV00005,2025-06-24,Central,Madhya Pradesh,Karan,Medanta,Paracetamol,Pain Relief,127,6,2
+INV00006,2025-01-13,Central,Uttar Pradesh,Neha,Manipal,Atorvastatin,Cardiac,128,28,8
+INV00007,2025-10-27,North,Haryana,Rohit,Fortis,Amlodipine,Cardiac,118,16,10
+INV00008,2025-07-23,Central,Uttar Pradesh,Karan,Narayana,Cefixime,Antibiotic,154,26,8
+INV00009,2025-01-13,Central,Uttar Pradesh,Sneha,Max,Insulin,Diabetes,219,65,0
+INV00010,2025-11-15,Central,Chhattisgarh,Rohit,Max,Paracetamol,Pain Relief,133,6,2
+INV00011,2025-12-12,North,Punjab,Karan,Narayana,Cefixime,Antibiotic,181,26,5
+INV00012,2025-12-24,Central,Chhattisgarh,Vikram,Narayana,Insulin,Diabetes,61,65,5
+INV00013,2025-01-17,East,West Bengal,Rohit,Rainbow,Metformin,Diabetes,102,14,2
+INV00014,2025-08-27,East,Bihar,Rohit,Narayana,Cefixime,Antibiotic,152,26,0
+INV00015,2025-08-23,East,West Bengal,Rohit,Medanta,Pantoprazole,Gastro,125,12,2
+INV00016,2025-02-02,West,Rajasthan,Karan,Rainbow,Cefixime,Antibiotic,104,26,0
+INV00017,2025-03-16,South,Tamil Nadu,Amit,Fortis,Amlodipine,Cardiac,10,16,8
+INV00018,2025-02-12,Central,Uttar Pradesh,Sneha,AIIMS,Insulin,Diabetes,40,65,10
+INV00019,2025-05-18,North,Haryana,Neha,Max,Insulin,Diabetes,11,65,5
+INV00020,2025-09-09,Central,Uttar Pradesh,Rahul,AIIMS,Vitamin D3,Supplements,131,10,10
+INV00021,2025-12-21,South,Telangana,Karan,Fortis,Vitamin D3,Supplements,116,10,2
+INV00022,2025-06-06,South,Telangana,Vikram,Narayana,Vitamin D3,Supplements,216,10,2
+INV00023,2025-07-12,Central,Madhya Pradesh,Priya,Narayana,Amoxicillin,Antibiotic,237,18,0
+INV00024,2025-11-27,North,Punjab,Amit,Apollo,Pantoprazole,Gastro,140,12,8
+INV00025,2025-08-19,East,Odisha,Priya,Rainbow,Atorvastatin,Cardiac,129,28,10
+INV00026,2025-03-20,Central,Uttar Pradesh,Sneha,Narayana,Azithromycin,Antibiotic,169,22,5
+INV00027,2025-04-30,West,Rajasthan,Priya,Narayana,Vitamin D3,Supplements,18,10,2
+INV00028,2025-11-28,South,Telangana,Amit,Rainbow,Metformin,Diabetes,232,14,2
+INV00029,2025-03-08,West,Rajasthan,Sneha,Max,Metformin,Diabetes,51,14,2
+INV00030,2025-08-06,West,Rajasthan,Vikram,Fortis,Atorvastatin,Cardiac,108,28,5
+INV00031,2025-03-31,South,Tamil Nadu,Rohit,Rainbow,Pantoprazole,Gastro,209,12,8
+INV00032,2025-04-01,East,Odisha,Rohit,Rainbow,Cefixime,Antibiotic,40,26,10
+INV00033,2025-02-18,Central,Madhya Pradesh,Sneha,Apollo,Atorvastatin,Cardiac,33,28,8
+INV00034,2025-10-07,East,Bihar,Rahul,Apollo,Amlodipine,Cardiac,100,16,2
+INV00035,2025-12-18,East,Bihar,Sneha,Fortis,Insulin,Diabetes,168,65,5
+INV00036,2025-04-20,Central,Uttar Pradesh,Karan,Medanta,Vitamin D3,Supplements,181,10,10
+INV00037,2025-05-16,South,Karnataka,Vikram,Max,Paracetamol,Pain Relief,37,6,0
+INV00038,2025-11-27,East,Bihar,Priya,Manipal,Azithromycin,Antibiotic,80,22,10
+INV00039,2025-06-11,North,Delhi,Karan,Medanta,Atorvastatin,Cardiac,26,28,0
+INV00040,2025-08-01,West,Maharashtra,Amit,Fortis,Atorvastatin,Cardiac,70,28,0
+INV00041,2025-02-18,East,Bihar,Neha,Manipal,Paracetamol,Pain Relief,209,6,8
+INV00042,2025-01-20,Central,Chhattisgarh,Neha,AIIMS,Vitamin D3,Supplements,162,10,8
+INV00043,2025-12-18,West,Gujarat,Karan,Narayana,Paracetamol,Pain Relief,84,6,5
+INV00044,2025-01-13,North,Punjab,Neha,Medanta,Amlodipine,Cardiac,196,16,0
+INV00045,2025-06-13,East,Bihar,Amit,Manipal,Amlodipine,Cardiac,60,16,10
+INV00046,2025-03-25,North,Haryana,Priya,Fortis,Paracetamol,Pain Relief,19,6,2
+INV00047,2025-11-02,Central,Uttar Pradesh,Karan,Apollo,Pantoprazole,Gastro,118,12,10
+INV00048,2025-08-01,South,Tamil Nadu,Vikram,AIIMS,Pantoprazole,Gastro,208,12,8
+INV00049,2025-04-04,South,Telangana,Amit,Narayana,Azithromycin,Antibiotic,237,22,5
+INV00050,2025-01-12,South,Karnataka,Karan,Rainbow,Amoxicillin,Antibiotic,116,18,5
+INV00051,2025-11-17,East,Bihar,Priya,Max,Azithromycin,Antibiotic,151,22,0
+INV00052,2025-06-24,Central,Uttar Pradesh,Neha,Apollo,Atorvastatin,Cardiac,178,28,0
+INV00053,2025-01-30,South,Karnataka,Rahul,Narayana,Cefixime,Antibiotic,191,26,5
+INV00054,2025-05-22,South,Tamil Nadu,Sneha,Manipal,Insulin,Diabetes,101,65,8
+INV00055,2025-08-31,West,Rajasthan,Karan,AIIMS,Insulin,Diabetes,50,65,8
+INV00056,2025-01-03,South,Tamil Nadu,Vikram,Apollo,Cefixime,Antibiotic,173,26,2
+INV00057,2025-07-10,North,Haryana,Karan,Max,Atorvastatin,Cardiac,192,28,0
+INV00058,2025-04-22,North,Haryana,Karan,Apollo,Insulin,Diabetes,110,65,8
+INV00059,2025-11-26,Central,Uttar Pradesh,Rahul,Fortis,Insulin,Diabetes,31,65,2
+INV00060,2025-10-08,West,Gujarat,Karan,Apollo,Pantoprazole,Gastro,198,12,10
+INV00061,2025-05-30,South,Tamil Nadu,Karan,Manipal,Azithromycin,Antibiotic,44,22,8
+INV00062,2025-11-07,South,Telangana,Rohit,Narayana,Metformin,Diabetes,101,14,10
+INV00063,2025-01-16,South,Karnataka,Neha,Max,Insulin,Diabetes,51,65,0
+INV00064,2025-12-08,North,Haryana,Amit,Manipal,Insulin,Diabetes,26,65,5
+INV00065,2025-09-30,East,West Bengal,Sneha,Max,Amoxicillin,Antibiotic,37,18,5
+INV00066,2025-02-07,West,Gujarat,Karan,Medanta,Paracetamol,Pain Relief,175,6,0
+INV00067,2025-09-13,East,West Bengal,Sneha,Manipal,Cefixime,Antibiotic,184,26,8
+INV00068,2025-02-12,Central,Madhya Pradesh,Priya,Rainbow,Pantoprazole,Gastro,209,12,5
+INV00069,2025-03-28,East,Odisha,Vikram,Manipal,Amoxicillin,Antibiotic,92,18,8
+INV00070,2025-04-01,West,Maharashtra,Rohit,AIIMS,Pantoprazole,Gastro,231,12,5
+INV00071,2025-10-30,East,Odisha,Sneha,Max,Amlodipine,Cardiac,123,16,10
+INV00072,2025-05-18,South,Tamil Nadu,Priya,Manipal,Amlodipine,Cardiac,78,16,8
+INV00073,2025-10-07,East,Bihar,Karan,AIIMS,Azithromycin,Antibiotic,94,22,2
+INV00074,2025-05-18,Central,Chhattisgarh,Rohit,Narayana,Paracetamol,Pain Relief,112,6,0
+INV00075,2025-12-12,Central,Chhattisgarh,Neha,Fortis,Pantoprazole,Gastro,183,12,8
+INV00076,2025-04-18,Central,Chhattisgarh,Neha,Manipal,Insulin,Diabetes,25,65,8
+INV00077,2025-05-17,South,Telangana,Karan,Max,Metformin,Diabetes,95,14,10
+INV00078,2025-09-01,Central,Chhattisgarh,Neha,Apollo,Amlodipine,Cardiac,19,16,2
+INV00079,2025-06-17,North,Delhi,Sneha,Rainbow,Atorvastatin,Cardiac,141,28,5
+INV00080,2025-02-10,Central,Uttar Pradesh,Sneha,Apollo,Pantoprazole,Gastro,34,12,2
+INV00081,2025-08-26,East,West Bengal,Rahul,Medanta,Amoxicillin,Antibiotic,31,18,10
+INV00082,2025-12-15,West,Rajasthan,Rahul,Fortis,Insulin,Diabetes,17,65,5
+INV00083,2025-04-05,West,Rajasthan,Sneha,Rainbow,Metformin,Diabetes,178,14,5
+INV00084,2025-06-12,East,Bihar,Rohit,Medanta,Pantoprazole,Gastro,135,12,5
+INV00085,2025-11-26,East,Odisha,Rahul,Apollo,Metformin,Diabetes,133,14,5
+INV00086,2025-04-12,East,Odisha,Karan,Narayana,Cefixime,Antibiotic,87,26,2
+INV00087,2025-07-30,Central,Madhya Pradesh,Karan,Rainbow,Metformin,Diabetes,167,14,0
+INV00088,2025-11-02,Central,Chhattisgarh,Rohit,Manipal,Insulin,Diabetes,179,65,5
+INV00089,2025-02-09,East,Bihar,Rahul,Medanta,Azithromycin,Antibiotic,233,22,10
+INV00090,2025-11-19,Central,Madhya Pradesh,Sneha,Apollo,Amlodipine,Cardiac,128,16,2
+INV00091,2025-09-18,South,Telangana,Rahul,AIIMS,Amlodipine,Cardiac,212,16,5
+INV00092,2025-10-14,West,Rajasthan,Neha,Manipal,Azithromycin,Antibiotic,176,22,8
+INV00093,2025-10-04,Central,Madhya Pradesh,Rahul,Max,Vitamin D3,Supplements,196,10,2
+INV00094,2025-02-01,South,Telangana,Amit,Medanta,Vitamin D3,Supplements,212,10,5
+INV00095,2025-05-17,South,Telangana,Neha,Max,Azithromycin,Antibiotic,127,22,2
+INV00096,2025-04-06,South,Telangana,Rahul,Narayana,Metformin,Diabetes,174,14,10
+INV00097,2025-01-15,West,Gujarat,Sneha,Manipal,Insulin,Diabetes,237,65,10
+INV00098,2025-12-15,North,Haryana,Vikram,Max,Cefixime,Antibiotic,240,26,5
+INV00099,2025-01-21,South,Tamil Nadu,Amit,Apollo,Insulin,Diabetes,34,65,5
+INV00100,2025-06-18,Central,Madhya Pradesh,Rahul,AIIMS,Atorvastatin,Cardiac,232,28,0
+INV00101,2025-04-13,West,Maharashtra,Sneha,AIIMS,Amlodipine,Cardiac,179,16,8
+INV00102,2025-03-23,South,Telangana,Vikram,Narayana,Pantoprazole,Gastro,127,12,5
+INV00103,2025-11-19,South,Telangana,Rohit,Rainbow,Atorvastatin,Cardiac,33,28,2
+INV00104,2025-02-10,South,Tamil Nadu,Rahul,Fortis,Paracetamol,Pain Relief,54,6,2
+INV00105,2025-08-08,West,Maharashtra,Rahul,Medanta,Amoxicillin,Antibiotic,83,18,5
+INV00106,2025-09-02,West,Rajasthan,Rohit,Medanta,Metformin,Diabetes,225,14,5
+INV00107,2025-02-25,West,Maharashtra,Sneha,Manipal,Azithromycin,Antibiotic,126,22,8
+INV00108,2025-01-25,Central,Uttar Pradesh,Neha,Medanta,Vitamin D3,Supplements,184,10,0
+INV00109,2025-06-27,West,Rajasthan,Priya,Medanta,Cefixime,Antibiotic,85,26,0
+INV00110,2025-01-22,North,Delhi,Rohit,Fortis,Vitamin D3,Supplements,108,10,10
+INV00111,2025-09-03,West,Rajasthan,Amit,Max,Vitamin D3,Supplements,239,10,5
+INV00112,2025-02-23,South,Tamil Nadu,Priya,Max,Metformin,Diabetes,146,14,5
+INV00113,2025-02-06,North,Haryana,Priya,Manipal,Metformin,Diabetes,193,14,2
+INV00114,2025-05-04,East,Odisha,Rohit,AIIMS,Cefixime,Antibiotic,112,26,2
+INV00115,2025-08-03,Central,Madhya Pradesh,Rohit,AIIMS,Pantoprazole,Gastro,162,12,2
+INV00116,2025-02-28,West,Rajasthan,Rohit,Narayana,Amoxicillin,Antibiotic,133,18,10
+INV00117,2025-04-22,North,Punjab,Amit,Rainbow,Cefixime,Antibiotic,210,26,2
+INV00118,2025-09-24,East,Odisha,Karan,Narayana,Amoxicillin,Antibiotic,231,18,10
+INV00119,2025-11-05,North,Haryana,Rahul,Fortis,Pantoprazole,Gastro,154,12,5
+INV00120,2025-02-08,South,Telangana,Rahul,Rainbow,Vitamin D3,Supplements,113,10,0
+INV00121,2025-07-25,North,Delhi,Sneha,AIIMS,Amlodipine,Cardiac,23,16,5
+INV00122,2025-05-17,South,Tamil Nadu,Priya,Medanta,Insulin,Diabetes,52,65,0
+INV00123,2025-03-01,South,Tamil Nadu,Amit,Manipal,Insulin,Diabetes,235,65,8
+INV00124,2025-04-08,Central,Uttar Pradesh,Rohit,Apollo,Metformin,Diabetes,84,14,0
+INV00125,2025-05-23,South,Karnataka,Amit,Medanta,Paracetamol,Pain Relief,168,6,0
+INV00126,2025-02-06,West,Rajasthan,Rahul,AIIMS,Atorvastatin,Cardiac,136,28,0
+INV00127,2025-04-27,Central,Uttar Pradesh,Vikram,Rainbow,Pantoprazole,Gastro,32,12,2
+INV00128,2025-07-31,North,Punjab,Priya,Rainbow,Metformin,Diabetes,182,14,10
+INV00129,2025-05-02,South,Karnataka,Sneha,Manipal,Azithromycin,Antibiotic,112,22,5
+INV00130,2025-02-17,South,Karnataka,Neha,Fortis,Cefixime,Antibiotic,201,26,2
+INV00131,2025-05-05,Central,Chhattisgarh,Rahul,Manipal,Insulin,Diabetes,54,65,8
+INV00132,2025-03-13,Central,Madhya Pradesh,Vikram,Fortis,Paracetamol,Pain Relief,188,6,8
+INV00133,2025-06-23,West,Rajasthan,Neha,Fortis,Vitamin D3,Supplements,200,10,10
+INV00134,2025-05-02,North,Delhi,Vikram,AIIMS,Atorvastatin,Cardiac,87,28,10
+INV00135,2025-04-02,Central,Chhattisgarh,Amit,Apollo,Vitamin D3,Supplements,97,10,2
+INV00136,2025-02-19,West,Maharashtra,Rohit,Max,Vitamin D3,Supplements,165,10,10
+INV00137,2025-02-04,West,Maharashtra,Amit,Medanta,Paracetamol,Pain Relief,47,6,8
+INV00138,2025-08-16,East,Bihar,Karan,Max,Metformin,Diabetes,107,14,0
+INV00139,2025-03-04,West,Maharashtra,Sneha,Manipal,Vitamin D3,Supplements,123,10,0
+INV00140,2025-08-13,West,Gujarat,Karan,Medanta,Atorvastatin,Cardiac,124,28,10
+INV00141,2025-06-01,West,Gujarat,Rahul,Fortis,Cefixime,Antibiotic,166,26,10
+INV00142,2025-04-20,North,Haryana,Karan,Narayana,Amoxicillin,Antibiotic,67,18,5
+INV00143,2025-04-28,South,Tamil Nadu,Rahul,Manipal,Paracetamol,Pain Relief,175,6,10
+INV00144,2025-11-12,West,Rajasthan,Karan,Narayana,Amoxicillin,Antibiotic,187,18,5
+INV00145,2025-05-05,East,West Bengal,Karan,Apollo,Cefixime,Antibiotic,198,26,10
+INV00146,2025-03-28,South,Tamil Nadu,Rahul,Rainbow,Atorvastatin,Cardiac,106,28,8
+INV00147,2025-06-07,North,Haryana,Amit,Manipal,Vitamin D3,Supplements,153,10,5
+INV00148,2025-12-20,West,Rajasthan,Karan,Manipal,Amoxicillin,Antibiotic,222,18,5
+INV00149,2025-04-23,West,Maharashtra,Vikram,Narayana,Insulin,Diabetes,109,65,10
+INV00150,2025-10-14,East,Bihar,Vikram,Manipal,Amoxicillin,Antibiotic,231,18,0
+INV00151,2025-04-21,North,Delhi,Rohit,Narayana,Amoxicillin,Antibiotic,131,18,2
+INV00152,2025-04-08,West,Gujarat,Amit,Fortis,Insulin,Diabetes,35,65,0
+INV00153,2025-03-05,South,Tamil Nadu,Neha,Fortis,Amlodipine,Cardiac,116,16,2
+INV00154,2025-01-02,East,West Bengal,Priya,Manipal,Atorvastatin,Cardiac,178,28,2
+INV00155,2025-02-20,West,Rajasthan,Priya,AIIMS,Amlodipine,Cardiac,233,16,10
+INV00156,2025-11-01,West,Maharashtra,Priya,Fortis,Pantoprazole,Gastro,98,12,2
+INV00157,2025-08-27,South,Karnataka,Vikram,Max,Cefixime,Antibiotic,33,26,0
+INV00158,2025-02-02,West,Gujarat,Rohit,Apollo,Amlodipine,Cardiac,124,16,8
+INV00159,2025-01-25,East,Odisha,Rahul,Narayana,Paracetamol,Pain Relief,173,6,0
+INV00160,2025-09-26,East,West Bengal,Vikram,Fortis,Insulin,Diabetes,99,65,2
+INV00161,2025-11-05,North,Haryana,Karan,Medanta,Azithromycin,Antibiotic,208,22,8
+INV00162,2025-07-06,North,Delhi,Vikram,Fortis,Amoxicillin,Antibiotic,157,18,10
+INV00163,2025-08-07,East,Bihar,Karan,AIIMS,Pantoprazole,Gastro,199,12,10
+INV00164,2025-09-28,Central,Chhattisgarh,Karan,Apollo,Azithromycin,Antibiotic,152,22,10
+INV00165,2025-08-24,East,Odisha,Vikram,Medanta,Insulin,Diabetes,63,65,10
+INV00166,2025-07-03,West,Rajasthan,Karan,Medanta,Azithromycin,Antibiotic,89,22,0
+INV00167,2025-01-01,Central,Madhya Pradesh,Neha,Manipal,Amoxicillin,Antibiotic,196,18,0
+INV00168,2025-11-28,East,Odisha,Rohit,Narayana,Amlodipine,Cardiac,182,16,0
+INV00169,2025-12-15,East,Odisha,Neha,Narayana,Amlodipine,Cardiac,101,16,0
+INV00170,2025-06-29,East,Odisha,Rohit,Apollo,Amlodipine,Cardiac,102,16,8
+INV00171,2025-11-05,West,Maharashtra,Karan,Apollo,Metformin,Diabetes,39,14,5
+INV00172,2025-07-16,West,Gujarat,Karan,Apollo,Atorvastatin,Cardiac,62,28,2
+INV00173,2025-04-28,North,Delhi,Amit,Manipal,Paracetamol,Pain Relief,249,6,10
+INV00174,2025-02-22,Central,Uttar Pradesh,Amit,Medanta,Cefixime,Antibiotic,42,26,0
+INV00175,2025-03-01,West,Rajasthan,Priya,Fortis,Amoxicillin,Antibiotic,213,18,0
+INV00176,2025-01-19,Central,Madhya Pradesh,Rohit,Apollo,Amlodipine,Cardiac,203,16,5
+INV00177,2025-10-13,West,Rajasthan,Rohit,AIIMS,Pantoprazole,Gastro,248,12,0
+INV00178,2025-03-18,West,Gujarat,Rahul,Narayana,Atorvastatin,Cardiac,193,28,0
+INV00179,2025-10-21,North,Punjab,Rohit,Rainbow,Cefixime,Antibiotic,172,26,2
+INV00180,2025-02-18,North,Delhi,Vikram,AIIMS,Atorvastatin,Cardiac,79,28,8
+INV00181,2025-03-19,Central,Madhya Pradesh,Neha,Max,Vitamin D3,Supplements,205,10,5
+INV00182,2025-04-09,North,Punjab,Vikram,Fortis,Paracetamol,Pain Relief,102,6,8
+INV00183,2025-07-07,North,Haryana,Priya,Medanta,Metformin,Diabetes,151,14,2
+INV00184,2025-05-12,South,Karnataka,Karan,Fortis,Pantoprazole,Gastro,220,12,10
+INV00185,2025-08-26,North,Haryana,Neha,Max,Amoxicillin,Antibiotic,53,18,2
+INV00186,2025-05-10,South,Telangana,Priya,Narayana,Insulin,Diabetes,74,65,10
+INV00187,2025-04-08,West,Maharashtra,Rahul,Manipal,Pantoprazole,Gastro,131,12,0
+INV00188,2025-11-16,Central,Chhattisgarh,Amit,Manipal,Azithromycin,Antibiotic,226,22,2
+INV00189,2025-11-22,East,West Bengal,Karan,Max,Cefixime,Antibiotic,78,26,8
+INV00190,2025-04-17,West,Gujarat,Priya,Medanta,Paracetamol,Pain Relief,183,6,8
+INV00191,2025-06-11,North,Punjab,Karan,Max,Cefixime,Antibiotic,189,26,0
+INV00192,2025-08-11,North,Delhi,Sneha,AIIMS,Atorvastatin,Cardiac,249,28,10
+INV00193,2025-06-11,North,Delhi,Amit,Manipal,Metformin,Diabetes,34,14,5
+INV00194,2025-07-30,West,Rajasthan,Neha,AIIMS,Insulin,Diabetes,20,65,5
+INV00195,2025-12-17,Central,Chhattisgarh,Vikram,Apollo,Cefixime,Antibiotic,170,26,5
+INV00196,2025-10-05,East,Odisha,Neha,Narayana,Amoxicillin,Antibiotic,147,18,0
+INV00197,2025-08-27,North,Haryana,Amit,Apollo,Amlodipine,Cardiac,130,16,2
+INV00198,2025-03-03,West,Rajasthan,Neha,Fortis,Amlodipine,Cardiac,77,16,0
+INV00199,2025-04-26,South,Telangana,Sneha,Medanta,Amlodipine,Cardiac,64,16,8
+INV00200,2025-01-20,North,Haryana,Rohit,Manipal,Paracetamol,Pain Relief,54,6,8
+INV00201,2025-12-26,South,Telangana,Karan,Max,Amoxicillin,Antibiotic,88,18,8
+INV00202,2025-08-12,East,Bihar,Vikram,AIIMS,Amlodipine,Cardiac,32,16,8
+INV00203,2025-04-21,West,Rajasthan,Rohit,Medanta,Pantoprazole,Gastro,207,12,5
+INV00204,2025-10-09,South,Karnataka,Sneha,Medanta,Pantoprazole,Gastro,57,12,0
+INV00205,2025-04-23,West,Rajasthan,Sneha,Medanta,Azithromycin,Antibiotic,169,22,8
+INV00206,2025-01-22,West,Gujarat,Karan,Fortis,Cefixime,Antibiotic,171,26,0
+INV00207,2025-06-22,East,Bihar,Priya,Narayana,Cefixime,Antibiotic,237,26,10
+INV00208,2025-06-10,Central,Chhattisgarh,Priya,Fortis,Amlodipine,Cardiac,188,16,5
+INV00209,2025-09-25,North,Delhi,Sneha,Manipal,Metformin,Diabetes,217,14,10
+INV00210,2025-05-16,East,Bihar,Karan,Apollo,Amoxicillin,Antibiotic,183,18,5
+INV00211,2025-05-21,South,Tamil Nadu,Karan,Rainbow,Vitamin D3,Supplements,142,10,0
+INV00212,2025-05-17,Central,Chhattisgarh,Vikram,Apollo,Azithromycin,Antibiotic,55,22,8
+INV00213,2025-07-09,North,Punjab,Amit,Apollo,Vitamin D3,Supplements,27,10,0
+INV00214,2025-11-17,North,Punjab,Rahul,Apollo,Metformin,Diabetes,15,14,8
+INV00215,2025-10-31,North,Delhi,Rohit,Apollo,Metformin,Diabetes,60,14,10
+INV00216,2025-04-13,South,Karnataka,Amit,Manipal,Cefixime,Antibiotic,125,26,0
+INV00217,2025-06-09,South,Telangana,Rohit,Rainbow,Metformin,Diabetes,187,14,10
+INV00218,2025-12-30,North,Punjab,Priya,Fortis,Amlodipine,Cardiac,88,16,8
+INV00219,2025-02-12,South,Karnataka,Amit,Max,Pantoprazole,Gastro,17,12,2
+INV00220,2025-01-20,Central,Madhya Pradesh,Karan,Apollo,Amoxicillin,Antibiotic,171,18,2
+INV00221,2025-06-08,North,Delhi,Vikram,AIIMS,Metformin,Diabetes,203,14,8
+INV00222,2025-09-10,North,Delhi,Neha,Manipal,Amlodipine,Cardiac,55,16,10
+INV00223,2025-02-11,South,Karnataka,Vikram,Rainbow,Metformin,Diabetes,20,14,10
+INV00224,2025-11-05,North,Punjab,Rohit,Apollo,Azithromycin,Antibiotic,231,22,5
+INV00225,2025-03-30,West,Rajasthan,Rahul,AIIMS,Vitamin D3,Supplements,162,10,10
+INV00226,2025-04-11,North,Punjab,Amit,Max,Amoxicillin,Antibiotic,134,18,0
+INV00227,2025-03-04,Central,Chhattisgarh,Priya,Max,Amlodipine,Cardiac,218,16,10
+INV00228,2025-02-24,Central,Chhattisgarh,Rohit,Apollo,Vitamin D3,Supplements,180,10,8
+INV00229,2025-06-10,West,Gujarat,Neha,Apollo,Pantoprazole,Gastro,118,12,8
+INV00230,2025-02-19,South,Tamil Nadu,Rohit,Narayana,Pantoprazole,Gastro,211,12,10
+INV00231,2025-10-25,South,Tamil Nadu,Sneha,Medanta,Pantoprazole,Gastro,150,12,0
+INV00232,2025-03-02,South,Tamil Nadu,Rahul,Narayana,Atorvastatin,Cardiac,77,28,2
+INV00233,2025-03-19,West,Rajasthan,Rahul,Apollo,Amlodipine,Cardiac,178,16,10
+INV00234,2025-09-28,South,Telangana,Rahul,Medanta,Metformin,Diabetes,49,14,2
+INV00235,2025-03-11,North,Punjab,Rahul,AIIMS,Atorvastatin,Cardiac,129,28,0
+INV00236,2025-01-23,Central,Chhattisgarh,Amit,Fortis,Pantoprazole,Gastro,148,12,10
+INV00237,2025-08-19,Central,Madhya Pradesh,Karan,Fortis,Insulin,Diabetes,90,65,0
+INV00238,2025-01-28,West,Maharashtra,Sneha,AIIMS,Insulin,Diabetes,201,65,2
+INV00239,2025-07-16,East,Bihar,Neha,Narayana,Azithromycin,Antibiotic,196,22,2
+INV00240,2025-03-13,West,Gujarat,Vikram,Apollo,Insulin,Diabetes,174,65,10
+INV00241,2025-12-19,South,Telangana,Vikram,Fortis,Paracetamol,Pain Relief,54,6,0
+INV00242,2025-06-26,South,Tamil Nadu,Amit,Rainbow,Insulin,Diabetes,20,65,0
+INV00243,2025-04-20,South,Telangana,Vikram,Narayana,Azithromycin,Antibiotic,163,22,5
+INV00244,2025-04-24,South,Karnataka,Rohit,Medanta,Atorvastatin,Cardiac,208,28,8
+INV00245,2025-01-18,East,West Bengal,Sneha,Manipal,Pantoprazole,Gastro,40,12,0
+INV00246,2025-04-10,North,Haryana,Rohit,Fortis,Amlodipine,Cardiac,195,16,8
+INV00247,2025-03-28,North,Punjab,Sneha,AIIMS,Paracetamol,Pain Relief,171,6,5
+INV00248,2025-06-23,North,Haryana,Neha,Apollo,Amlodipine,Cardiac,162,16,10
+INV00249,2025-01-09,West,Maharashtra,Neha,Medanta,Insulin,Diabetes,65,65,0
+INV00250,2025-01-22,West,Maharashtra,Amit,Max,Paracetamol,Pain Relief,55,6,5
+INV00251,2025-02-25,North,Punjab,Rahul,Apollo,Azithromycin,Antibiotic,104,22,0
+INV00252,2025-09-30,North,Delhi,Karan,Fortis,Atorvastatin,Cardiac,216,28,10
+INV00253,2025-03-01,South,Telangana,Amit,Max,Atorvastatin,Cardiac,217,28,2
+INV00254,2025-11-22,Central,Madhya Pradesh,Sneha,Manipal,Amlodipine,Cardiac,214,16,2
+INV00255,2025-04-05,North,Delhi,Sneha,Narayana,Azithromycin,Antibiotic,62,22,8
+INV00256,2025-09-06,Central,Chhattisgarh,Amit,Medanta,Cefixime,Antibiotic,192,26,0
+INV00257,2025-03-29,East,Odisha,Vikram,Manipal,Atorvastatin,Cardiac,83,28,2
+INV00258,2025-08-17,East,Odisha,Karan,Fortis,Azithromycin,Antibiotic,172,22,2
+INV00259,2025-06-08,Central,Chhattisgarh,Rohit,Narayana,Cefixime,Antibiotic,112,26,0
+INV00260,2025-02-15,East,West Bengal,Sneha,Narayana,Cefixime,Antibiotic,195,26,0
+INV00261,2025-01-11,East,Odisha,Vikram,Manipal,Pantoprazole,Gastro,126,12,0
+INV00262,2025-01-25,Central,Chhattisgarh,Vikram,Medanta,Amlodipine,Cardiac,188,16,2
+INV00263,2025-09-18,South,Tamil Nadu,Rahul,Narayana,Amoxicillin,Antibiotic,149,18,8
+INV00264,2025-01-06,West,Rajasthan,Vikram,Medanta,Paracetamol,Pain Relief,75,6,5
+INV00265,2025-06-06,West,Maharashtra,Sneha,Rainbow,Vitamin D3,Supplements,55,10,0
+INV00266,2025-10-04,East,West Bengal,Rahul,Narayana,Amlodipine,Cardiac,109,16,0
+INV00267,2025-07-19,West,Rajasthan,Vikram,Manipal,Pantoprazole,Gastro,30,12,8
+INV00268,2025-01-30,East,Odisha,Rahul,Apollo,Insulin,Diabetes,179,65,2
+INV00269,2025-03-29,Central,Madhya Pradesh,Amit,Rainbow,Amlodipine,Cardiac,114,16,10
+INV00270,2025-11-12,East,Odisha,Priya,Fortis,Amoxicillin,Antibiotic,11,18,0
+INV00271,2025-11-03,Central,Chhattisgarh,Vikram,Apollo,Insulin,Diabetes,17,65,2
+INV00272,2025-03-27,Central,Madhya Pradesh,Rohit,Apollo,Azithromycin,Antibiotic,32,22,8
+INV00273,2025-11-13,Central,Uttar Pradesh,Karan,Medanta,Azithromycin,Antibiotic,57,22,8
+INV00274,2025-01-27,Central,Uttar Pradesh,Vikram,Max,Azithromycin,Antibiotic,80,22,5
+INV00275,2025-08-28,South,Tamil Nadu,Karan,Narayana,Paracetamol,Pain Relief,249,6,8
+INV00276,2025-03-26,East,Bihar,Sneha,Fortis,Amoxicillin,Antibiotic,120,18,8
+INV00277,2025-11-02,West,Maharashtra,Priya,Medanta,Cefixime,Antibiotic,33,26,5
+INV00278,2025-06-03,South,Tamil Nadu,Vikram,Rainbow,Atorvastatin,Cardiac,44,28,5
+INV00279,2025-09-30,South,Telangana,Amit,AIIMS,Paracetamol,Pain Relief,65,6,2
+INV00280,2025-08-10,North,Haryana,Vikram,Narayana,Azithromycin,Antibiotic,161,22,2
+INV00281,2025-02-15,South,Karnataka,Sneha,Fortis,Cefixime,Antibiotic,54,26,10
+INV00282,2025-02-16,East,Odisha,Amit,Max,Cefixime,Antibiotic,173,26,10
+INV00283,2025-11-12,East,West Bengal,Amit,Rainbow,Azithromycin,Antibiotic,85,22,2
+INV00284,2025-06-14,East,Odisha,Sneha,Rainbow,Amlodipine,Cardiac,34,16,8
+INV00285,2025-06-01,West,Gujarat,Rahul,Narayana,Amoxicillin,Antibiotic,230,18,0
+INV00286,2025-06-11,West,Maharashtra,Priya,Fortis,Atorvastatin,Cardiac,84,28,5
+INV00287,2025-07-30,Central,Madhya Pradesh,Vikram,Manipal,Atorvastatin,Cardiac,224,28,10
+INV00288,2025-01-24,East,West Bengal,Rohit,Medanta,Pantoprazole,Gastro,192,12,10
+INV00289,2025-05-26,East,Bihar,Priya,Apollo,Paracetamol,Pain Relief,38,6,2
+INV00290,2025-07-10,South,Tamil Nadu,Amit,Medanta,Paracetamol,Pain Relief,205,6,0
+INV00291,2025-08-26,Central,Uttar Pradesh,Priya,Manipal,Amoxicillin,Antibiotic,222,18,10
+INV00292,2025-01-08,West,Maharashtra,Amit,Fortis,Paracetamol,Pain Relief,157,6,5
+INV00293,2025-06-08,East,Odisha,Priya,Manipal,Atorvastatin,Cardiac,36,28,5
+INV00294,2025-12-09,West,Maharashtra,Rahul,Fortis,Pantoprazole,Gastro,22,12,2
+INV00295,2025-10-20,East,Bihar,Amit,Max,Atorvastatin,Cardiac,176,28,0
+INV00296,2025-11-16,Central,Uttar Pradesh,Amit,Medanta,Insulin,Diabetes,159,65,10
+INV00297,2025-02-08,East,Odisha,Rahul,AIIMS,Amoxicillin,Antibiotic,134,18,2
+INV00298,2025-11-27,South,Telangana,Rohit,Manipal,Amlodipine,Cardiac,228,16,0
+INV00299,2025-06-17,West,Gujarat,Rahul,Medanta,Insulin,Diabetes,128,65,5
+INV00300,2025-01-06,East,Odisha,Karan,Apollo,Insulin,Diabetes,197,65,8
+INV00301,2025-09-25,East,Odisha,Vikram,Max,Pantoprazole,Gastro,203,12,5
+INV00302,2025-05-20,South,Tamil Nadu,Vikram,Fortis,Insulin,Diabetes,143,65,8
+INV00303,2025-01-15,South,Telangana,Neha,Narayana,Atorvastatin,Cardiac,30,28,2
+INV00304,2025-07-05,East,West Bengal,Vikram,Medanta,Cefixime,Antibiotic,50,26,8
+INV00305,2025-10-04,West,Rajasthan,Priya,Medanta,Vitamin D3,Supplements,178,10,2
+INV00306,2025-08-27,South,Telangana,Priya,Medanta,Paracetamol,Pain Relief,66,6,0
+INV00307,2025-08-24,West,Gujarat,Rohit,Narayana,Atorvastatin,Cardiac,59,28,10
+INV00308,2025-12-01,Central,Uttar Pradesh,Priya,Apollo,Amlodipine,Cardiac,88,16,5
+INV00309,2025-08-09,North,Delhi,Sneha,Medanta,Insulin,Diabetes,21,65,8
+INV00310,2025-08-05,Central,Madhya Pradesh,Priya,Medanta,Pantoprazole,Gastro,58,12,10
+INV00311,2025-07-26,East,West Bengal,Amit,Rainbow,Atorvastatin,Cardiac,246,28,5
+INV00312,2025-09-30,West,Maharashtra,Rohit,Max,Cefixime,Antibiotic,186,26,5
+INV00313,2025-06-01,West,Maharashtra,Rahul,Max,Amlodipine,Cardiac,239,16,0
+INV00314,2025-05-18,South,Telangana,Neha,Max,Insulin,Diabetes,181,65,5
+INV00315,2025-03-22,Central,Uttar Pradesh,Neha,Rainbow,Metformin,Diabetes,205,14,10
+INV00316,2025-02-02,West,Gujarat,Vikram,Rainbow,Insulin,Diabetes,140,65,5
+INV00317,2025-10-28,Central,Chhattisgarh,Priya,Rainbow,Vitamin D3,Supplements,162,10,8
+INV00318,2025-06-12,Central,Chhattisgarh,Neha,Narayana,Pantoprazole,Gastro,119,12,0
+INV00319,2025-05-30,East,Bihar,Sneha,Narayana,Pantoprazole,Gastro,135,12,0
+INV00320,2025-09-10,Central,Uttar Pradesh,Neha,AIIMS,Insulin,Diabetes,27,65,8
+INV00321,2025-06-05,South,Telangana,Rohit,Fortis,Atorvastatin,Cardiac,135,28,8
+INV00322,2025-04-13,East,Odisha,Karan,Apollo,Insulin,Diabetes,220,65,2
+INV00323,2025-02-06,South,Telangana,Priya,Rainbow,Metformin,Diabetes,53,14,2
+INV00324,2025-04-15,Central,Chhattisgarh,Rohit,Manipal,Metformin,Diabetes,18,14,5
+INV00325,2025-09-01,Central,Chhattisgarh,Rohit,Manipal,Metformin,Diabetes,187,14,5
+INV00326,2025-10-28,East,West Bengal,Amit,Fortis,Cefixime,Antibiotic,250,26,8
+INV00327,2025-04-02,Central,Uttar Pradesh,Sneha,AIIMS,Vitamin D3,Supplements,45,10,8
+INV00328,2025-05-24,North,Punjab,Priya,Medanta,Cefixime,Antibiotic,64,26,5
+INV00329,2025-06-16,North,Haryana,Sneha,Rainbow,Paracetamol,Pain Relief,172,6,10
+INV00330,2025-07-26,West,Gujarat,Rohit,Medanta,Amoxicillin,Antibiotic,133,18,0
+INV00331,2025-04-11,East,West Bengal,Sneha,Fortis,Cefixime,Antibiotic,52,26,5
+INV00332,2025-10-09,East,Odisha,Rohit,Fortis,Azithromycin,Antibiotic,67,22,2
+INV00333,2025-05-09,West,Maharashtra,Karan,AIIMS,Atorvastatin,Cardiac,220,28,0
+INV00334,2025-05-23,Central,Madhya Pradesh,Rahul,Medanta,Amlodipine,Cardiac,248,16,2
+INV00335,2025-04-19,North,Delhi,Neha,Fortis,Atorvastatin,Cardiac,235,28,10
+INV00336,2025-02-21,South,Telangana,Karan,Manipal,Insulin,Diabetes,214,65,8
+INV00337,2025-02-07,East,Odisha,Vikram,Narayana,Atorvastatin,Cardiac,53,28,8
+INV00338,2025-07-06,North,Haryana,Rahul,Apollo,Azithromycin,Antibiotic,216,22,5
+INV00339,2025-07-08,South,Karnataka,Priya,Narayana,Amlodipine,Cardiac,56,16,8
+INV00340,2025-10-05,Central,Madhya Pradesh,Neha,Apollo,Pantoprazole,Gastro,55,12,8
+INV00341,2025-12-31,North,Punjab,Rahul,Narayana,Metformin,Diabetes,100,14,10
+INV00342,2025-01-11,East,Odisha,Neha,Fortis,Amlodipine,Cardiac,219,16,10
+INV00343,2025-01-10,South,Telangana,Amit,Rainbow,Metformin,Diabetes,27,14,5
+INV00344,2025-07-06,West,Gujarat,Rohit,Max,Pantoprazole,Gastro,189,12,2
+INV00345,2025-09-25,South,Telangana,Sneha,Apollo,Atorvastatin,Cardiac,249,28,2
+INV00346,2025-06-25,South,Tamil Nadu,Amit,Max,Amlodipine,Cardiac,66,16,2
+INV00347,2025-04-17,Central,Madhya Pradesh,Neha,Apollo,Atorvastatin,Cardiac,187,28,8
+INV00348,2025-03-07,North,Delhi,Rohit,Manipal,Vitamin D3,Supplements,93,10,2
+INV00349,2025-10-14,East,West Bengal,Karan,Medanta,Atorvastatin,Cardiac,137,28,5
+INV00350,2025-02-10,East,Bihar,Neha,Manipal,Pantoprazole,Gastro,168,12,2
+INV00351,2025-11-02,Central,Uttar Pradesh,Priya,Rainbow,Azithromycin,Antibiotic,21,22,2
+INV00352,2025-11-20,West,Maharashtra,Rohit,AIIMS,Paracetamol,Pain Relief,12,6,2
+INV00353,2025-03-15,West,Gujarat,Amit,Manipal,Pantoprazole,Gastro,136,12,10
+INV00354,2025-06-17,West,Rajasthan,Priya,AIIMS,Metformin,Diabetes,208,14,8
+INV00355,2025-03-16,West,Gujarat,Sneha,Max,Paracetamol,Pain Relief,214,6,5
+INV00356,2025-12-20,West,Maharashtra,Rohit,Apollo,Pantoprazole,Gastro,196,12,8
+INV00357,2025-09-14,South,Karnataka,Amit,Narayana,Metformin,Diabetes,50,14,8
+INV00358,2025-03-09,West,Gujarat,Karan,Medanta,Amoxicillin,Antibiotic,93,18,2
+INV00359,2025-04-26,West,Gujarat,Amit,Medanta,Atorvastatin,Cardiac,62,28,0
+INV00360,2025-12-22,North,Haryana,Priya,Rainbow,Atorvastatin,Cardiac,50,28,8
+INV00361,2025-12-18,North,Haryana,Rahul,Max,Atorvastatin,Cardiac,95,28,0
+INV00362,2025-02-08,East,Odisha,Neha,Rainbow,Azithromycin,Antibiotic,112,22,8
+INV00363,2025-07-28,East,West Bengal,Neha,Fortis,Azithromycin,Antibiotic,144,22,10
+INV00364,2025-10-23,East,West Bengal,Sneha,Max,Insulin,Diabetes,160,65,10
+INV00365,2025-09-01,North,Delhi,Priya,AIIMS,Cefixime,Antibiotic,32,26,8
+INV00366,2025-01-15,East,Odisha,Amit,Fortis,Cefixime,Antibiotic,111,26,10
+INV00367,2025-07-17,West,Gujarat,Karan,Rainbow,Cefixime,Antibiotic,162,26,8
+INV00368,2025-09-13,Central,Chhattisgarh,Priya,Rainbow,Amoxicillin,Antibiotic,198,18,8
+INV00369,2025-04-07,West,Gujarat,Rahul,AIIMS,Metformin,Diabetes,109,14,5
+INV00370,2025-12-26,Central,Chhattisgarh,Amit,Max,Amlodipine,Cardiac,121,16,10
+INV00371,2025-06-21,South,Tamil Nadu,Rohit,Medanta,Cefixime,Antibiotic,35,26,5
+INV00372,2025-09-01,East,Bihar,Sneha,AIIMS,Cefixime,Antibiotic,172,26,2
+INV00373,2025-12-08,West,Maharashtra,Vikram,Narayana,Atorvastatin,Cardiac,185,28,2
+INV00374,2025-05-12,North,Punjab,Priya,Fortis,Atorvastatin,Cardiac,40,28,10
+INV00375,2025-02-20,South,Tamil Nadu,Rahul,Apollo,Amoxicillin,Antibiotic,91,18,5
+INV00376,2025-10-22,North,Delhi,Neha,AIIMS,Atorvastatin,Cardiac,56,28,0
+INV00377,2025-09-04,West,Maharashtra,Rohit,Medanta,Insulin,Diabetes,77,65,2
+INV00378,2025-04-29,North,Punjab,Rohit,Manipal,Cefixime,Antibiotic,32,26,2
+INV00379,2025-07-11,West,Gujarat,Neha,Narayana,Azithromycin,Antibiotic,93,22,0
+INV00380,2025-09-13,West,Maharashtra,Vikram,Apollo,Atorvastatin,Cardiac,23,28,0
+INV00381,2025-12-03,South,Karnataka,Vikram,Narayana,Metformin,Diabetes,57,14,8
+INV00382,2025-04-17,Central,Chhattisgarh,Rohit,Narayana,Cefixime,Antibiotic,110,26,8
+INV00383,2025-02-07,Central,Chhattisgarh,Rohit,AIIMS,Cefixime,Antibiotic,28,26,8
+INV00384,2025-10-18,East,West Bengal,Karan,Apollo,Insulin,Diabetes,168,65,10
+INV00385,2025-10-17,South,Telangana,Rohit,Medanta,Cefixime,Antibiotic,166,26,8
+INV00386,2025-06-05,South,Tamil Nadu,Amit,Apollo,Azithromycin,Antibiotic,74,22,8
+INV00387,2025-06-09,North,Haryana,Amit,Rainbow,Insulin,Diabetes,217,65,10
+INV00388,2025-11-06,South,Tamil Nadu,Neha,Apollo,Amlodipine,Cardiac,87,16,2
+INV00389,2025-05-10,Central,Chhattisgarh,Amit,Max,Cefixime,Antibiotic,99,26,2
+INV00390,2025-08-05,North,Delhi,Rohit,Narayana,Vitamin D3,Supplements,250,10,2
+INV00391,2025-06-10,Central,Madhya Pradesh,Neha,Fortis,Amlodipine,Cardiac,187,16,10
+INV00392,2025-08-30,North,Delhi,Rohit,Narayana,Atorvastatin,Cardiac,220,28,0
+INV00393,2025-06-22,South,Karnataka,Karan,Rainbow,Cefixime,Antibiotic,187,26,10
+INV00394,2025-03-28,North,Haryana,Rahul,Narayana,Amlodipine,Cardiac,189,16,2
+INV00395,2025-04-04,East,West Bengal,Rohit,Apollo,Vitamin D3,Supplements,125,10,10
+INV00396,2025-06-02,Central,Chhattisgarh,Karan,Max,Cefixime,Antibiotic,150,26,5
+INV00397,2025-03-10,East,West Bengal,Neha,Apollo,Azithromycin,Antibiotic,170,22,5
+INV00398,2025-02-13,South,Telangana,Rohit,Narayana,Pantoprazole,Gastro,218,12,0
+INV00399,2025-05-27,East,West Bengal,Priya,Rainbow,Amoxicillin,Antibiotic,49,18,0
+INV00400,2025-04-09,West,Rajasthan,Neha,Narayana,Insulin,Diabetes,141,65,0
+INV00401,2025-02-09,West,Maharashtra,Karan,Fortis,Azithromycin,Antibiotic,24,22,2
+INV00402,2025-05-26,East,Odisha,Rohit,Manipal,Azithromycin,Antibiotic,61,22,0
+INV00403,2025-01-23,North,Delhi,Rohit,Rainbow,Pantoprazole,Gastro,245,12,5
+INV00404,2025-09-17,West,Rajasthan,Rohit,Fortis,Atorvastatin,Cardiac,19,28,0
+INV00405,2025-02-21,North,Delhi,Rahul,AIIMS,Insulin,Diabetes,44,65,0
+INV00406,2025-01-31,Central,Chhattisgarh,Neha,Medanta,Amoxicillin,Antibiotic,247,18,8
+INV00407,2025-03-06,West,Maharashtra,Rohit,Narayana,Paracetamol,Pain Relief,50,6,10
+INV00408,2025-01-19,West,Rajasthan,Karan,Manipal,Azithromycin,Antibiotic,229,22,2
+INV00409,2025-07-25,South,Karnataka,Priya,Medanta,Paracetamol,Pain Relief,209,6,5
+INV00410,2025-08-16,South,Tamil Nadu,Amit,Apollo,Amoxicillin,Antibiotic,33,18,2
+INV00411,2025-11-17,North,Delhi,Vikram,Narayana,Azithromycin,Antibiotic,238,22,8
+INV00412,2025-01-06,North,Haryana,Neha,Manipal,Azithromycin,Antibiotic,244,22,10
+INV00413,2025-10-08,South,Karnataka,Neha,Apollo,Azithromycin,Antibiotic,136,22,0
+INV00414,2025-07-29,North,Punjab,Rohit,Narayana,Atorvastatin,Cardiac,26,28,2
+INV00415,2025-12-25,West,Maharashtra,Karan,Fortis,Pantoprazole,Gastro,61,12,10
+INV00416,2025-05-19,North,Haryana,Vikram,Max,Paracetamol,Pain Relief,21,6,2
+INV00417,2025-11-26,South,Telangana,Sneha,Max,Pantoprazole,Gastro,131,12,0
+INV00418,2025-04-15,West,Rajasthan,Rahul,Manipal,Amoxicillin,Antibiotic,37,18,0
+INV00419,2025-10-19,North,Punjab,Rahul,Medanta,Azithromycin,Antibiotic,87,22,2
+INV00420,2025-05-07,North,Delhi,Sneha,Manipal,Atorvastatin,Cardiac,250,28,8
+INV00421,2025-02-23,West,Maharashtra,Sneha,Manipal,Azithromycin,Antibiotic,125,22,10
+INV00422,2025-07-23,Central,Madhya Pradesh,Neha,AIIMS,Vitamin D3,Supplements,23,10,10
+INV00423,2025-03-15,East,West Bengal,Priya,Fortis,Pantoprazole,Gastro,209,12,0
+INV00424,2025-09-07,West,Rajasthan,Rahul,Manipal,Insulin,Diabetes,77,65,0
+INV00425,2025-07-29,North,Punjab,Rahul,Fortis,Pantoprazole,Gastro,233,12,8
+INV00426,2025-04-05,North,Haryana,Priya,Fortis,Paracetamol,Pain Relief,238,6,8
+INV00427,2025-05-26,Central,Chhattisgarh,Neha,Medanta,Atorvastatin,Cardiac,172,28,0
+INV00428,2025-09-08,Central,Madhya Pradesh,Sneha,Medanta,Pantoprazole,Gastro,220,12,0
+INV00429,2025-04-23,Central,Uttar Pradesh,Karan,AIIMS,Insulin,Diabetes,173,65,10
+INV00430,2025-02-02,East,Bihar,Priya,Apollo,Vitamin D3,Supplements,135,10,0
+INV00431,2025-09-03,North,Haryana,Karan,Max,Atorvastatin,Cardiac,18,28,5
+INV00432,2025-10-30,North,Delhi,Amit,Manipal,Atorvastatin,Cardiac,182,28,2
+INV00433,2025-02-03,East,Bihar,Priya,Narayana,Metformin,Diabetes,90,14,2
+INV00434,2025-05-07,North,Haryana,Karan,Narayana,Metformin,Diabetes,144,14,5
+INV00435,2025-04-14,South,Tamil Nadu,Amit,Rainbow,Metformin,Diabetes,107,14,5
+INV00436,2025-03-06,North,Punjab,Rohit,Rainbow,Pantoprazole,Gastro,15,12,5
+INV00437,2025-07-16,South,Tamil Nadu,Vikram,Max,Amoxicillin,Antibiotic,184,18,0
+INV00438,2025-02-19,North,Delhi,Rohit,Manipal,Paracetamol,Pain Relief,67,6,0
+INV00439,2025-12-20,West,Maharashtra,Priya,Manipal,Metformin,Diabetes,186,14,2
+INV00440,2025-02-20,West,Maharashtra,Priya,Rainbow,Vitamin D3,Supplements,44,10,8
+INV00441,2025-03-28,North,Delhi,Karan,Manipal,Cefixime,Antibiotic,222,26,10
+INV00442,2025-10-16,Central,Madhya Pradesh,Karan,Manipal,Atorvastatin,Cardiac,46,28,10
+INV00443,2025-04-07,South,Karnataka,Sneha,Apollo,Paracetamol,Pain Relief,11,6,2
+INV00444,2025-05-18,West,Maharashtra,Priya,Narayana,Atorvastatin,Cardiac,164,28,5
+INV00445,2025-01-19,South,Tamil Nadu,Vikram,Fortis,Amlodipine,Cardiac,64,16,2
+INV00446,2025-07-14,East,Bihar,Neha,Narayana,Vitamin D3,Supplements,180,10,8
+INV00447,2025-07-04,Central,Uttar Pradesh,Priya,Rainbow,Vitamin D3,Supplements,154,10,5
+INV00448,2025-05-05,West,Maharashtra,Priya,Apollo,Atorvastatin,Cardiac,137,28,8
+INV00449,2025-09-06,South,Tamil Nadu,Neha,Apollo,Pantoprazole,Gastro,163,12,0
+INV00450,2025-05-07,North,Delhi,Sneha,Medanta,Insulin,Diabetes,104,65,5
+INV00451,2025-06-18,Central,Madhya Pradesh,Rohit,Manipal,Amoxicillin,Antibiotic,20,18,8
+INV00452,2025-04-11,West,Rajasthan,Karan,Medanta,Cefixime,Antibiotic,214,26,0
+INV00453,2025-06-02,East,Bihar,Sneha,Fortis,Paracetamol,Pain Relief,97,6,10
+INV00454,2025-12-25,West,Rajasthan,Priya,Apollo,Atorvastatin,Cardiac,58,28,5
+INV00455,2025-06-21,North,Delhi,Rahul,Max,Cefixime,Antibiotic,235,26,10
+INV00456,2025-06-24,North,Punjab,Amit,AIIMS,Insulin,Diabetes,230,65,8
+INV00457,2025-07-08,South,Tamil Nadu,Vikram,Max,Atorvastatin,Cardiac,181,28,8
+INV00458,2025-12-03,Central,Uttar Pradesh,Rohit,Max,Pantoprazole,Gastro,38,12,2
+INV00459,2025-02-24,North,Punjab,Priya,Narayana,Pantoprazole,Gastro,127,12,8
+INV00460,2025-06-22,East,Bihar,Rahul,Narayana,Metformin,Diabetes,94,14,0
+INV00461,2025-04-25,West,Maharashtra,Vikram,Narayana,Metformin,Diabetes,101,14,2
+INV00462,2025-06-09,Central,Uttar Pradesh,Rahul,AIIMS,Amlodipine,Cardiac,131,16,8
+INV00463,2025-10-06,Central,Uttar Pradesh,Sneha,Medanta,Pantoprazole,Gastro,226,12,2
+INV00464,2025-07-05,West,Gujarat,Amit,AIIMS,Pantoprazole,Gastro,207,12,5
+INV00465,2025-12-26,Central,Madhya Pradesh,Rahul,AIIMS,Amlodipine,Cardiac,135,16,2
+INV00466,2025-12-14,Central,Madhya Pradesh,Sneha,Fortis,Amlodipine,Cardiac,133,16,10
+INV00467,2025-02-09,East,West Bengal,Karan,Max,Cefixime,Antibiotic,75,26,10
+INV00468,2025-09-20,North,Punjab,Rohit,Manipal,Insulin,Diabetes,96,65,2
+INV00469,2025-06-20,South,Karnataka,Neha,AIIMS,Insulin,Diabetes,246,65,2
+INV00470,2025-11-16,South,Karnataka,Priya,Apollo,Amlodipine,Cardiac,167,16,5
+INV00471,2025-08-16,North,Haryana,Amit,Max,Paracetamol,Pain Relief,126,6,8
+INV00472,2025-02-12,East,Odisha,Rahul,Fortis,Azithromycin,Antibiotic,79,22,5
+INV00473,2025-04-30,West,Gujarat,Sneha,Manipal,Paracetamol,Pain Relief,190,6,10
+INV00474,2025-05-12,West,Rajasthan,Vikram,Max,Pantoprazole,Gastro,246,12,0
+INV00475,2025-05-24,East,Bihar,Neha,Narayana,Pantoprazole,Gastro,78,12,2
+INV00476,2025-11-21,South,Telangana,Vikram,Fortis,Amoxicillin,Antibiotic,115,18,2
+INV00477,2025-10-21,East,Odisha,Vikram,Medanta,Insulin,Diabetes,196,65,10
+INV00478,2025-08-22,East,West Bengal,Sneha,Manipal,Metformin,Diabetes,71,14,5
+INV00479,2025-07-18,Central,Uttar Pradesh,Vikram,AIIMS,Amoxicillin,Antibiotic,112,18,8
+INV00480,2025-01-26,Central,Chhattisgarh,Karan,Fortis,Metformin,Diabetes,128,14,2
+INV00481,2025-08-09,East,Odisha,Neha,Max,Vitamin D3,Supplements,109,10,10
+INV00482,2025-10-10,North,Haryana,Priya,Max,Insulin,Diabetes,17,65,8
+INV00483,2025-11-12,East,Odisha,Priya,Fortis,Paracetamol,Pain Relief,16,6,0
+INV00484,2025-05-19,East,Bihar,Amit,Apollo,Azithromycin,Antibiotic,129,22,5
+INV00485,2025-03-21,North,Haryana,Sneha,Apollo,Atorvastatin,Cardiac,177,28,10
+INV00486,2025-02-15,South,Karnataka,Amit,Medanta,Atorvastatin,Cardiac,22,28,5
+INV00487,2025-06-01,West,Gujarat,Vikram,Apollo,Atorvastatin,Cardiac,134,28,0
+INV00488,2025-05-19,Central,Chhattisgarh,Rohit,AIIMS,Amlodipine,Cardiac,37,16,10
+INV00489,2025-05-07,East,Bihar,Priya,Medanta,Pantoprazole,Gastro,92,12,2
+INV00490,2025-06-24,North,Punjab,Karan,Fortis,Azithromycin,Antibiotic,170,22,2
+INV00491,2025-08-29,North,Haryana,Karan,Apollo,Paracetamol,Pain Relief,104,6,5
+INV00492,2025-09-30,East,Bihar,Rahul,Apollo,Pantoprazole,Gastro,82,12,2
+INV00493,2025-08-04,North,Haryana,Rohit,Apollo,Atorvastatin,Cardiac,29,28,0
+INV00494,2025-02-25,South,Telangana,Neha,Rainbow,Pantoprazole,Gastro,229,12,10
+INV00495,2025-11-24,Central,Uttar Pradesh,Karan,Narayana,Cefixime,Antibiotic,202,26,5
+INV00496,2025-07-24,North,Punjab,Priya,Narayana,Azithromycin,Antibiotic,151,22,5
+INV00497,2025-09-23,North,Punjab,Vikram,Apollo,Amlodipine,Cardiac,68,16,0
+INV00498,2025-09-21,West,Rajasthan,Priya,Rainbow,Atorvastatin,Cardiac,159,28,5
+INV00499,2025-01-12,North,Haryana,Neha,Medanta,Metformin,Diabetes,115,14,5
+INV00500,2025-07-26,Central,Chhattisgarh,Karan,Narayana,Insulin,Diabetes,31,65,10
+INV00501,2025-04-12,East,Odisha,Priya,AIIMS,Cefixime,Antibiotic,46,26,8
+INV00502,2025-04-13,Central,Uttar Pradesh,Priya,Max,Pantoprazole,Gastro,167,12,8
+INV00503,2025-08-22,South,Tamil Nadu,Vikram,Apollo,Atorvastatin,Cardiac,79,28,0
+INV00504,2025-09-20,North,Punjab,Priya,Max,Atorvastatin,Cardiac,79,28,0
+INV00505,2025-05-19,East,West Bengal,Amit,AIIMS,Cefixime,Antibiotic,56,26,8
+INV00506,2025-11-13,North,Haryana,Sneha,Medanta,Amlodipine,Cardiac,215,16,0
+INV00507,2025-05-01,Central,Uttar Pradesh,Rahul,Rainbow,Metformin,Diabetes,243,14,0
+INV00508,2025-09-01,Central,Madhya Pradesh,Karan,AIIMS,Azithromycin,Antibiotic,227,22,2
+INV00509,2025-12-19,Central,Uttar Pradesh,Vikram,Narayana,Insulin,Diabetes,130,65,0
+INV00510,2025-05-16,South,Karnataka,Rohit,Apollo,Amlodipine,Cardiac,103,16,8
+INV00511,2025-05-21,East,West Bengal,Priya,Manipal,Pantoprazole,Gastro,247,12,0
+INV00512,2025-11-14,West,Maharashtra,Rahul,AIIMS,Amoxicillin,Antibiotic,157,18,0
+INV00513,2025-02-06,North,Punjab,Amit,Apollo,Amoxicillin,Antibiotic,227,18,5
+INV00514,2025-11-26,West,Gujarat,Priya,Narayana,Atorvastatin,Cardiac,179,28,8
+INV00515,2025-03-02,Central,Chhattisgarh,Neha,Apollo,Amoxicillin,Antibiotic,166,18,2
+INV00516,2025-04-21,East,West Bengal,Karan,Apollo,Azithromycin,Antibiotic,234,22,5
+INV00517,2025-09-29,East,Odisha,Sneha,Manipal,Paracetamol,Pain Relief,169,6,2
+INV00518,2025-08-04,Central,Madhya Pradesh,Priya,Max,Atorvastatin,Cardiac,28,28,2
+INV00519,2025-10-28,West,Maharashtra,Vikram,Max,Cefixime,Antibiotic,133,26,0
+INV00520,2025-09-09,North,Punjab,Karan,Medanta,Paracetamol,Pain Relief,118,6,5
+INV00521,2025-12-25,North,Delhi,Rahul,Manipal,Azithromycin,Antibiotic,194,22,8
+INV00522,2025-09-27,Central,Madhya Pradesh,Rohit,AIIMS,Metformin,Diabetes,224,14,8
+INV00523,2025-09-14,South,Tamil Nadu,Priya,Manipal,Paracetamol,Pain Relief,217,6,5
+INV00524,2025-12-21,East,Bihar,Vikram,Apollo,Insulin,Diabetes,197,65,10
+INV00525,2025-03-31,North,Haryana,Rahul,AIIMS,Azithromycin,Antibiotic,57,22,5
+INV00526,2025-06-16,East,West Bengal,Neha,Medanta,Amlodipine,Cardiac,66,16,5
+INV00527,2025-06-15,East,West Bengal,Priya,Max,Azithromycin,Antibiotic,11,22,0
+INV00528,2025-03-14,East,Bihar,Karan,AIIMS,Paracetamol,Pain Relief,51,6,0
+INV00529,2025-06-12,East,Odisha,Neha,AIIMS,Atorvastatin,Cardiac,222,28,2
+INV00530,2025-04-16,Central,Uttar Pradesh,Rahul,AIIMS,Azithromycin,Antibiotic,135,22,8
+INV00531,2025-07-11,East,West Bengal,Priya,Max,Insulin,Diabetes,55,65,10
+INV00532,2025-03-27,South,Telangana,Karan,Apollo,Azithromycin,Antibiotic,127,22,2
+INV00533,2025-08-11,North,Haryana,Neha,Max,Atorvastatin,Cardiac,68,28,10
+INV00534,2025-06-25,North,Haryana,Amit,Manipal,Amoxicillin,Antibiotic,93,18,5
+INV00535,2025-01-23,West,Rajasthan,Karan,Manipal,Vitamin D3,Supplements,74,10,2
+INV00536,2025-11-17,South,Karnataka,Amit,Medanta,Insulin,Diabetes,35,65,8
+INV00537,2025-02-06,East,Bihar,Sneha,Max,Atorvastatin,Cardiac,13,28,8
+INV00538,2025-11-24,West,Maharashtra,Vikram,Medanta,Pantoprazole,Gastro,110,12,0
+INV00539,2025-09-23,East,Bihar,Vikram,Fortis,Insulin,Diabetes,132,65,10
+INV00540,2025-05-17,East,West Bengal,Karan,Narayana,Metformin,Diabetes,23,14,8
+INV00541,2025-03-13,East,Odisha,Priya,Rainbow,Atorvastatin,Cardiac,59,28,5
+INV00542,2025-07-16,South,Karnataka,Rohit,Manipal,Paracetamol,Pain Relief,157,6,0
+INV00543,2025-01-27,North,Haryana,Vikram,Apollo,Pantoprazole,Gastro,53,12,0
+INV00544,2025-02-21,South,Karnataka,Priya,Medanta,Amoxicillin,Antibiotic,100,18,5
+INV00545,2025-06-16,Central,Uttar Pradesh,Rohit,Fortis,Atorvastatin,Cardiac,147,28,0
+INV00546,2025-08-17,West,Maharashtra,Sneha,Apollo,Atorvastatin,Cardiac,215,28,10
+INV00547,2025-05-10,West,Maharashtra,Rahul,Medanta,Vitamin D3,Supplements,76,10,5
+INV00548,2025-11-20,West,Maharashtra,Rohit,Apollo,Pantoprazole,Gastro,94,12,0
+INV00549,2025-03-20,North,Delhi,Priya,AIIMS,Amlodipine,Cardiac,154,16,0
+INV00550,2025-03-09,East,West Bengal,Rahul,Manipal,Paracetamol,Pain Relief,226,6,0
+INV00551,2025-09-23,North,Delhi,Rahul,Narayana,Cefixime,Antibiotic,174,26,2
+INV00552,2025-10-13,South,Tamil Nadu,Vikram,Medanta,Amlodipine,Cardiac,226,16,10
+INV00553,2025-07-24,North,Haryana,Priya,AIIMS,Cefixime,Antibiotic,235,26,5
+INV00554,2025-09-13,South,Tamil Nadu,Karan,Fortis,Metformin,Diabetes,180,14,8
+INV00555,2025-09-12,East,West Bengal,Neha,Medanta,Pantoprazole,Gastro,132,12,8
+INV00556,2025-08-13,West,Gujarat,Sneha,Medanta,Cefixime,Antibiotic,244,26,5
+INV00557,2025-03-04,Central,Madhya Pradesh,Rahul,AIIMS,Insulin,Diabetes,155,65,2
+INV00558,2025-11-28,East,Bihar,Vikram,AIIMS,Paracetamol,Pain Relief,214,6,5
+INV00559,2025-08-05,East,Odisha,Karan,AIIMS,Atorvastatin,Cardiac,61,28,2
+INV00560,2025-04-24,Central,Uttar Pradesh,Amit,AIIMS,Atorvastatin,Cardiac,23,28,5
+INV00561,2025-03-03,Central,Chhattisgarh,Sneha,Manipal,Atorvastatin,Cardiac,247,28,8
+INV00562,2025-08-30,South,Karnataka,Amit,Fortis,Metformin,Diabetes,176,14,2
+INV00563,2025-09-08,West,Maharashtra,Sneha,Apollo,Azithromycin,Antibiotic,189,22,5
+INV00564,2025-12-26,West,Rajasthan,Vikram,Narayana,Paracetamol,Pain Relief,164,6,5
+INV00565,2025-06-28,North,Delhi,Vikram,AIIMS,Pantoprazole,Gastro,96,12,5
+INV00566,2025-08-12,Central,Chhattisgarh,Amit,Narayana,Azithromycin,Antibiotic,53,22,0
+INV00567,2025-08-30,East,Odisha,Priya,Max,Atorvastatin,Cardiac,173,28,8
+INV00568,2025-03-19,East,West Bengal,Priya,Apollo,Amlodipine,Cardiac,50,16,2
+INV00569,2025-06-24,Central,Uttar Pradesh,Neha,Fortis,Insulin,Diabetes,16,65,10
+INV00570,2025-10-08,Central,Madhya Pradesh,Rahul,Manipal,Azithromycin,Antibiotic,211,22,10
+INV00571,2025-11-16,East,West Bengal,Neha,Medanta,Insulin,Diabetes,157,65,0
+INV00572,2025-12-07,East,Odisha,Rahul,Manipal,Amlodipine,Cardiac,139,16,2
+INV00573,2025-05-01,South,Tamil Nadu,Sneha,Fortis,Atorvastatin,Cardiac,152,28,5
+INV00574,2025-12-01,West,Rajasthan,Karan,Max,Amlodipine,Cardiac,81,16,10
+INV00575,2025-09-23,North,Haryana,Priya,Fortis,Pantoprazole,Gastro,168,12,0
+INV00576,2025-12-14,West,Gujarat,Rohit,Fortis,Amoxicillin,Antibiotic,33,18,8
+INV00577,2025-12-29,South,Telangana,Karan,Max,Vitamin D3,Supplements,104,10,8
+INV00578,2025-04-26,East,West Bengal,Neha,Medanta,Vitamin D3,Supplements,98,10,5
+INV00579,2025-01-03,West,Gujarat,Sneha,AIIMS,Azithromycin,Antibiotic,123,22,5
+INV00580,2025-03-11,East,Odisha,Amit,Max,Vitamin D3,Supplements,166,10,2
+INV00581,2025-10-11,South,Karnataka,Neha,Fortis,Pantoprazole,Gastro,236,12,5
+INV00582,2025-10-01,South,Telangana,Rahul,Narayana,Atorvastatin,Cardiac,78,28,8
+INV00583,2025-10-10,East,Bihar,Karan,Max,Azithromycin,Antibiotic,158,22,10
+INV00584,2025-05-07,West,Rajasthan,Sneha,Narayana,Amoxicillin,Antibiotic,118,18,2
+INV00585,2025-03-15,North,Haryana,Rahul,Apollo,Azithromycin,Antibiotic,19,22,2
+INV00586,2025-09-04,Central,Uttar Pradesh,Priya,Manipal,Vitamin D3,Supplements,86,10,8
+INV00587,2025-01-28,Central,Uttar Pradesh,Karan,Max,Pantoprazole,Gastro,33,12,0
+INV00588,2025-08-26,South,Telangana,Neha,Rainbow,Cefixime,Antibiotic,73,26,10
+INV00589,2025-02-03,South,Karnataka,Amit,Fortis,Cefixime,Antibiotic,178,26,8
+INV00590,2025-10-06,North,Punjab,Vikram,AIIMS,Pantoprazole,Gastro,241,12,5
+INV00591,2025-01-07,North,Haryana,Vikram,Fortis,Atorvastatin,Cardiac,145,28,8
+INV00592,2025-03-08,South,Tamil Nadu,Amit,Narayana,Pantoprazole,Gastro,190,12,10
+INV00593,2025-01-05,West,Maharashtra,Rohit,Medanta,Amoxicillin,Antibiotic,194,18,10
+INV00594,2025-04-20,East,Bihar,Priya,Apollo,Pantoprazole,Gastro,103,12,10
+INV00595,2025-04-10,Central,Chhattisgarh,Priya,Rainbow,Paracetamol,Pain Relief,21,6,2
+INV00596,2025-08-03,North,Delhi,Karan,AIIMS,Amoxicillin,Antibiotic,45,18,8
+INV00597,2025-01-14,Central,Madhya Pradesh,Amit,Manipal,Amlodipine,Cardiac,122,16,8
+INV00598,2025-08-28,South,Tamil Nadu,Neha,Rainbow,Amoxicillin,Antibiotic,148,18,10
+INV00599,2025-03-18,West,Rajasthan,Neha,Max,Metformin,Diabetes,80,14,0
+INV00600,2025-05-19,South,Telangana,Sneha,Medanta,Azithromycin,Antibiotic,23,22,8
+INV00601,2025-06-01,Central,Madhya Pradesh,Karan,Fortis,Amoxicillin,Antibiotic,98,18,5
+INV00602,2025-04-05,West,Gujarat,Rahul,Manipal,Insulin,Diabetes,101,65,5
+INV00603,2025-04-29,North,Punjab,Sneha,Rainbow,Pantoprazole,Gastro,227,12,5
+INV00604,2025-03-13,North,Punjab,Amit,Medanta,Metformin,Diabetes,170,14,5
+INV00605,2025-05-24,North,Delhi,Priya,AIIMS,Cefixime,Antibiotic,158,26,8
+INV00606,2025-06-13,East,West Bengal,Neha,Apollo,Paracetamol,Pain Relief,41,6,8
+INV00607,2025-02-21,North,Haryana,Rohit,Narayana,Atorvastatin,Cardiac,95,28,10
+INV00608,2025-05-14,North,Punjab,Karan,Max,Paracetamol,Pain Relief,97,6,5
+INV00609,2025-11-11,South,Tamil Nadu,Priya,Narayana,Amlodipine,Cardiac,148,16,2
+INV00610,2025-10-02,West,Maharashtra,Vikram,Medanta,Metformin,Diabetes,151,14,10
+INV00611,2025-06-14,South,Telangana,Rohit,Max,Insulin,Diabetes,170,65,10
+INV00612,2025-09-29,Central,Chhattisgarh,Rohit,Apollo,Pantoprazole,Gastro,207,12,2
+INV00613,2025-06-05,West,Maharashtra,Rahul,Medanta,Pantoprazole,Gastro,95,12,0
+INV00614,2025-09-09,East,Odisha,Amit,Medanta,Pantoprazole,Gastro,245,12,10
+INV00615,2025-04-02,West,Rajasthan,Rohit,Rainbow,Atorvastatin,Cardiac,233,28,5
+INV00616,2025-02-06,North,Haryana,Rohit,Medanta,Pantoprazole,Gastro,130,12,2
+INV00617,2025-09-27,West,Gujarat,Sneha,Max,Cefixime,Antibiotic,48,26,8
+INV00618,2025-03-01,Central,Uttar Pradesh,Sneha,Manipal,Pantoprazole,Gastro,16,12,10
+INV00619,2025-03-28,East,West Bengal,Rohit,AIIMS,Cefixime,Antibiotic,179,26,2
+INV00620,2025-04-27,East,Odisha,Sneha,Fortis,Pantoprazole,Gastro,42,12,5
+INV00621,2025-01-24,East,West Bengal,Rahul,Max,Vitamin D3,Supplements,156,10,8
+INV00622,2025-10-25,West,Gujarat,Vikram,Manipal,Cefixime,Antibiotic,113,26,5
+INV00623,2025-08-23,East,Bihar,Rahul,Max,Atorvastatin,Cardiac,184,28,5
+INV00624,2025-03-10,West,Maharashtra,Rohit,Rainbow,Cefixime,Antibiotic,230,26,0
+INV00625,2025-07-10,North,Delhi,Rahul,AIIMS,Azithromycin,Antibiotic,216,22,2
+INV00626,2025-08-15,East,Odisha,Vikram,Rainbow,Paracetamol,Pain Relief,82,6,5
+INV00627,2025-11-22,West,Maharashtra,Amit,Fortis,Pantoprazole,Gastro,145,12,5
+INV00628,2025-09-03,South,Tamil Nadu,Priya,Fortis,Vitamin D3,Supplements,155,10,0
+INV00629,2025-08-27,North,Haryana,Sneha,Fortis,Azithromycin,Antibiotic,170,22,5
+INV00630,2025-03-05,South,Karnataka,Amit,Manipal,Paracetamol,Pain Relief,225,6,8
+INV00631,2025-10-01,North,Punjab,Neha,Narayana,Cefixime,Antibiotic,39,26,0
+INV00632,2025-08-08,North,Delhi,Sneha,AIIMS,Amlodipine,Cardiac,224,16,5
+INV00633,2025-02-10,East,West Bengal,Rohit,Max,Pantoprazole,Gastro,21,12,2
+INV00634,2025-05-08,North,Delhi,Neha,Rainbow,Azithromycin,Antibiotic,22,22,10
+INV00635,2025-01-09,West,Gujarat,Karan,Apollo,Atorvastatin,Cardiac,123,28,10
+INV00636,2025-09-21,West,Maharashtra,Neha,Rainbow,Azithromycin,Antibiotic,46,22,2
+INV00637,2025-04-18,Central,Madhya Pradesh,Priya,Max,Cefixime,Antibiotic,28,26,10
+INV00638,2025-02-09,West,Maharashtra,Karan,Apollo,Metformin,Diabetes,82,14,5
+INV00639,2025-07-07,West,Gujarat,Neha,Medanta,Amlodipine,Cardiac,198,16,8
+INV00640,2025-09-05,North,Punjab,Amit,Manipal,Amlodipine,Cardiac,127,16,8
+INV00641,2025-09-30,East,West Bengal,Amit,AIIMS,Paracetamol,Pain Relief,89,6,10
+INV00642,2025-08-09,Central,Uttar Pradesh,Rahul,Manipal,Cefixime,Antibiotic,117,26,10
+INV00643,2025-02-18,North,Punjab,Neha,Apollo,Pantoprazole,Gastro,192,12,8
+INV00644,2025-03-30,East,West Bengal,Vikram,Max,Cefixime,Antibiotic,239,26,5
+INV00645,2025-07-25,South,Tamil Nadu,Karan,Manipal,Amlodipine,Cardiac,62,16,8
+INV00646,2025-08-08,North,Punjab,Rahul,Max,Insulin,Diabetes,20,65,5
+INV00647,2025-09-22,West,Maharashtra,Rohit,Rainbow,Azithromycin,Antibiotic,115,22,0
+INV00648,2025-11-04,South,Telangana,Rohit,Max,Vitamin D3,Supplements,74,10,8
+INV00649,2025-08-11,South,Tamil Nadu,Sneha,Rainbow,Cefixime,Antibiotic,190,26,10
+INV00650,2025-01-11,East,Odisha,Rahul,Rainbow,Amoxicillin,Antibiotic,131,18,2
+INV00651,2025-11-22,North,Delhi,Rahul,Narayana,Vitamin D3,Supplements,197,10,5
+INV00652,2025-04-10,North,Haryana,Neha,Fortis,Metformin,Diabetes,136,14,0
+INV00653,2025-06-30,East,Odisha,Vikram,AIIMS,Amoxicillin,Antibiotic,141,18,2
+INV00654,2025-01-07,North,Delhi,Priya,Max,Insulin,Diabetes,104,65,0
+INV00655,2025-07-02,North,Delhi,Amit,Max,Amlodipine,Cardiac,146,16,0
+INV00656,2025-07-18,Central,Chhattisgarh,Rahul,Fortis,Insulin,Diabetes,34,65,5
+INV00657,2025-05-02,South,Telangana,Neha,Max,Amlodipine,Cardiac,198,16,2
+INV00658,2025-01-31,North,Punjab,Karan,Apollo,Insulin,Diabetes,131,65,2
+INV00659,2025-03-12,West,Maharashtra,Vikram,Fortis,Atorvastatin,Cardiac,122,28,8
+INV00660,2025-12-14,West,Gujarat,Rahul,Manipal,Cefixime,Antibiotic,154,26,0
+INV00661,2025-09-12,West,Rajasthan,Vikram,Medanta,Paracetamol,Pain Relief,198,6,0
+INV00662,2025-09-01,North,Punjab,Vikram,AIIMS,Pantoprazole,Gastro,186,12,0
+INV00663,2025-06-30,North,Haryana,Priya,Max,Pantoprazole,Gastro,229,12,8
+INV00664,2025-05-14,South,Tamil Nadu,Neha,AIIMS,Vitamin D3,Supplements,67,10,10
+INV00665,2025-06-26,West,Maharashtra,Rahul,Apollo,Vitamin D3,Supplements,238,10,8
+INV00666,2025-08-30,West,Maharashtra,Karan,Max,Cefixime,Antibiotic,24,26,8
+INV00667,2025-06-22,South,Karnataka,Karan,Manipal,Metformin,Diabetes,229,14,5
+INV00668,2025-12-16,West,Maharashtra,Priya,Fortis,Paracetamol,Pain Relief,53,6,5
+INV00669,2025-07-12,West,Maharashtra,Rohit,AIIMS,Amoxicillin,Antibiotic,225,18,5
+INV00670,2025-02-15,East,West Bengal,Amit,Apollo,Azithromycin,Antibiotic,190,22,10
+INV00671,2025-05-01,South,Karnataka,Sneha,Fortis,Amoxicillin,Antibiotic,169,18,8
+INV00672,2025-08-29,West,Rajasthan,Karan,Medanta,Metformin,Diabetes,211,14,0
+INV00673,2025-09-02,North,Haryana,Neha,Rainbow,Insulin,Diabetes,15,65,2
+INV00674,2025-01-26,Central,Madhya Pradesh,Karan,Max,Atorvastatin,Cardiac,189,28,2
+INV00675,2025-11-08,Central,Uttar Pradesh,Rohit,Narayana,Vitamin D3,Supplements,127,10,8
+INV00676,2025-01-31,South,Tamil Nadu,Amit,Fortis,Atorvastatin,Cardiac,110,28,5
+INV00677,2025-12-06,Central,Uttar Pradesh,Rahul,Rainbow,Cefixime,Antibiotic,168,26,0
+INV00678,2025-11-07,North,Delhi,Neha,Narayana,Pantoprazole,Gastro,96,12,8
+INV00679,2025-07-08,North,Delhi,Neha,Medanta,Insulin,Diabetes,209,65,0
+INV00680,2025-11-28,East,Odisha,Karan,Fortis,Amoxicillin,Antibiotic,237,18,10
+INV00681,2025-02-11,South,Karnataka,Rahul,AIIMS,Cefixime,Antibiotic,200,26,10
+INV00682,2025-01-13,South,Tamil Nadu,Priya,Fortis,Azithromycin,Antibiotic,120,22,8
+INV00683,2025-08-25,East,West Bengal,Vikram,Narayana,Atorvastatin,Cardiac,17,28,2
+INV00684,2025-01-15,Central,Chhattisgarh,Amit,Apollo,Atorvastatin,Cardiac,74,28,0
+INV00685,2025-03-09,Central,Chhattisgarh,Rahul,Rainbow,Amoxicillin,Antibiotic,235,18,5
+INV00686,2025-05-10,Central,Chhattisgarh,Sneha,Medanta,Paracetamol,Pain Relief,46,6,5
+INV00687,2025-08-13,West,Gujarat,Neha,AIIMS,Cefixime,Antibiotic,214,26,5
+INV00688,2025-06-26,North,Haryana,Priya,Narayana,Amoxicillin,Antibiotic,181,18,0
+INV00689,2025-10-26,North,Punjab,Rohit,Fortis,Insulin,Diabetes,36,65,5
+INV00690,2025-07-29,Central,Madhya Pradesh,Neha,Max,Pantoprazole,Gastro,243,12,2
+INV00691,2025-08-27,East,Bihar,Amit,Medanta,Azithromycin,Antibiotic,232,22,0
+INV00692,2025-12-15,South,Telangana,Karan,Medanta,Amlodipine,Cardiac,164,16,5
+INV00693,2025-06-03,East,Bihar,Neha,Apollo,Paracetamol,Pain Relief,96,6,5
+INV00694,2025-01-28,Central,Madhya Pradesh,Sneha,Apollo,Amoxicillin,Antibiotic,195,18,2
+INV00695,2025-04-17,South,Karnataka,Vikram,Narayana,Insulin,Diabetes,189,65,10
+INV00696,2025-08-27,West,Rajasthan,Rohit,AIIMS,Pantoprazole,Gastro,126,12,10
+INV00697,2025-03-11,North,Delhi,Neha,Max,Paracetamol,Pain Relief,41,6,8
+INV00698,2025-07-01,North,Punjab,Karan,Medanta,Amlodipine,Cardiac,173,16,10
+INV00699,2025-02-23,East,Odisha,Vikram,Fortis,Vitamin D3,Supplements,91,10,10
+INV00700,2025-09-06,Central,Chhattisgarh,Vikram,Rainbow,Amoxicillin,Antibiotic,150,18,2
+INV00701,2025-12-21,South,Tamil Nadu,Karan,Apollo,Atorvastatin,Cardiac,130,28,0
+INV00702,2025-02-15,Central,Madhya Pradesh,Rahul,Apollo,Metformin,Diabetes,150,14,2
+INV00703,2025-05-26,North,Haryana,Amit,Medanta,Paracetamol,Pain Relief,181,6,2
+INV00704,2025-03-05,South,Telangana,Vikram,Medanta,Amlodipine,Cardiac,87,16,8
+INV00705,2025-04-16,North,Delhi,Sneha,Max,Pantoprazole,Gastro,129,12,10
+INV00706,2025-05-17,East,Odisha,Neha,Rainbow,Cefixime,Antibiotic,138,26,8
+INV00707,2025-05-11,North,Punjab,Rahul,Rainbow,Vitamin D3,Supplements,50,10,0
+INV00708,2025-04-22,Central,Uttar Pradesh,Vikram,Fortis,Atorvastatin,Cardiac,104,28,0
+INV00709,2025-02-25,Central,Chhattisgarh,Rahul,Fortis,Amlodipine,Cardiac,82,16,10
+INV00710,2025-05-27,West,Maharashtra,Rohit,Max,Pantoprazole,Gastro,35,12,0
+INV00711,2025-10-26,South,Karnataka,Sneha,Apollo,Pantoprazole,Gastro,191,12,0
+INV00712,2025-06-23,North,Haryana,Sneha,Medanta,Azithromycin,Antibiotic,150,22,10
+INV00713,2025-12-13,East,Bihar,Amit,Manipal,Paracetamol,Pain Relief,225,6,8
+INV00714,2025-11-16,South,Tamil Nadu,Rohit,Apollo,Vitamin D3,Supplements,239,10,2
+INV00715,2025-10-21,North,Punjab,Karan,Narayana,Paracetamol,Pain Relief,232,6,2
+INV00716,2025-07-09,East,Odisha,Neha,Medanta,Pantoprazole,Gastro,217,12,8
+INV00717,2025-04-05,East,Odisha,Neha,Medanta,Metformin,Diabetes,214,14,10
+INV00718,2025-03-09,West,Rajasthan,Neha,Max,Vitamin D3,Supplements,85,10,5
+INV00719,2025-03-26,West,Maharashtra,Karan,Rainbow,Amoxicillin,Antibiotic,241,18,5
+INV00720,2025-02-21,East,West Bengal,Amit,Narayana,Amoxicillin,Antibiotic,30,18,2
+INV00721,2025-04-16,North,Haryana,Priya,Narayana,Paracetamol,Pain Relief,41,6,5
+INV00722,2025-11-25,Central,Uttar Pradesh,Priya,AIIMS,Amlodipine,Cardiac,147,16,8
+INV00723,2025-03-03,Central,Madhya Pradesh,Karan,Apollo,Atorvastatin,Cardiac,206,28,0
+INV00724,2025-01-08,West,Gujarat,Amit,Fortis,Atorvastatin,Cardiac,248,28,0
+INV00725,2025-10-18,West,Rajasthan,Sneha,Manipal,Pantoprazole,Gastro,80,12,0
+INV00726,2025-01-02,Central,Madhya Pradesh,Neha,Max,Pantoprazole,Gastro,91,12,8
+INV00727,2025-01-22,East,Bihar,Neha,Manipal,Atorvastatin,Cardiac,76,28,8
+INV00728,2025-05-03,West,Gujarat,Neha,AIIMS,Amoxicillin,Antibiotic,92,18,0
+INV00729,2025-06-13,North,Punjab,Rohit,Medanta,Pantoprazole,Gastro,53,12,2
+INV00730,2025-06-27,South,Tamil Nadu,Rohit,Fortis,Azithromycin,Antibiotic,223,22,0
+INV00731,2025-02-13,East,Bihar,Amit,Manipal,Azithromycin,Antibiotic,224,22,2
+INV00732,2025-08-26,West,Rajasthan,Karan,AIIMS,Paracetamol,Pain Relief,143,6,5
+INV00733,2025-02-22,Central,Uttar Pradesh,Karan,Manipal,Cefixime,Antibiotic,133,26,8
+INV00734,2025-11-01,West,Gujarat,Sneha,Apollo,Metformin,Diabetes,191,14,2
+INV00735,2025-06-29,North,Delhi,Vikram,Narayana,Amlodipine,Cardiac,11,16,5
+INV00736,2025-01-28,South,Karnataka,Rahul,Medanta,Insulin,Diabetes,182,65,2
+INV00737,2025-06-02,West,Rajasthan,Karan,Fortis,Paracetamol,Pain Relief,172,6,2
+INV00738,2025-05-21,East,West Bengal,Rohit,Medanta,Pantoprazole,Gastro,63,12,2
+INV00739,2025-05-24,Central,Uttar Pradesh,Rahul,Rainbow,Amoxicillin,Antibiotic,149,18,10
+INV00740,2025-03-28,East,Bihar,Rahul,Max,Paracetamol,Pain Relief,183,6,0
+INV00741,2025-11-25,North,Haryana,Rohit,Apollo,Atorvastatin,Cardiac,101,28,8
+INV00742,2025-07-03,South,Tamil Nadu,Amit,Apollo,Amlodipine,Cardiac,65,16,5
+INV00743,2025-11-27,West,Maharashtra,Rohit,Max,Paracetamol,Pain Relief,105,6,0
+INV00744,2025-02-09,North,Haryana,Amit,Narayana,Paracetamol,Pain Relief,70,6,0
+INV00745,2025-04-27,Central,Madhya Pradesh,Priya,AIIMS,Cefixime,Antibiotic,202,26,10
+INV00746,2025-03-27,East,Bihar,Sneha,Rainbow,Atorvastatin,Cardiac,97,28,5
+INV00747,2025-03-05,North,Punjab,Priya,Narayana,Amlodipine,Cardiac,175,16,0
+INV00748,2025-12-20,West,Maharashtra,Karan,Rainbow,Metformin,Diabetes,84,14,5
+INV00749,2025-01-28,Central,Chhattisgarh,Priya,Apollo,Pantoprazole,Gastro,147,12,0
+INV00750,2025-09-30,Central,Uttar Pradesh,Rohit,Max,Paracetamol,Pain Relief,212,6,2
+INV00751,2025-07-01,South,Tamil Nadu,Sneha,Medanta,Amlodipine,Cardiac,173,16,0
+INV00752,2025-12-05,South,Karnataka,Vikram,Manipal,Vitamin D3,Supplements,104,10,8
+INV00753,2025-04-08,Central,Chhattisgarh,Neha,Fortis,Atorvastatin,Cardiac,76,28,2
+INV00754,2025-02-24,East,Bihar,Sneha,Apollo,Amlodipine,Cardiac,164,16,8
+INV00755,2025-03-22,South,Tamil Nadu,Rohit,Apollo,Amlodipine,Cardiac,18,16,10
+INV00756,2025-04-03,North,Haryana,Vikram,Fortis,Cefixime,Antibiotic,137,26,10
+INV00757,2025-07-04,North,Haryana,Neha,Narayana,Cefixime,Antibiotic,23,26,8
+INV00758,2025-05-31,North,Haryana,Priya,Medanta,Atorvastatin,Cardiac,163,28,10
+INV00759,2025-10-08,Central,Madhya Pradesh,Neha,Max,Metformin,Diabetes,42,14,5
+INV00760,2025-07-11,South,Karnataka,Vikram,Manipal,Amlodipine,Cardiac,187,16,5
+INV00761,2025-08-20,North,Delhi,Amit,Manipal,Paracetamol,Pain Relief,188,6,2
+INV00762,2025-11-07,Central,Madhya Pradesh,Karan,Max,Pantoprazole,Gastro,203,12,5
+INV00763,2025-07-03,North,Haryana,Rohit,Apollo,Metformin,Diabetes,213,14,5
+INV00764,2025-11-15,South,Tamil Nadu,Rohit,Medanta,Amoxicillin,Antibiotic,190,18,2
+INV00765,2025-09-20,South,Telangana,Sneha,Medanta,Vitamin D3,Supplements,132,10,2
+INV00766,2025-11-26,South,Karnataka,Vikram,Max,Metformin,Diabetes,211,14,8
+INV00767,2025-08-13,East,West Bengal,Vikram,Narayana,Metformin,Diabetes,239,14,2
+INV00768,2025-03-29,East,Odisha,Amit,Fortis,Amlodipine,Cardiac,142,16,10
+INV00769,2025-02-15,West,Rajasthan,Amit,Apollo,Cefixime,Antibiotic,215,26,0
+INV00770,2025-11-26,West,Rajasthan,Rahul,Fortis,Cefixime,Antibiotic,147,26,5
+INV00771,2025-03-02,South,Karnataka,Vikram,Rainbow,Azithromycin,Antibiotic,198,22,8
+INV00772,2025-03-02,East,Bihar,Neha,Apollo,Paracetamol,Pain Relief,208,6,10
+INV00773,2025-01-04,East,Odisha,Neha,Apollo,Atorvastatin,Cardiac,168,28,0
+INV00774,2025-05-27,East,Bihar,Karan,Apollo,Atorvastatin,Cardiac,217,28,2
+INV00775,2025-09-27,North,Punjab,Rahul,Apollo,Metformin,Diabetes,45,14,2
+INV00776,2025-05-17,East,West Bengal,Vikram,AIIMS,Azithromycin,Antibiotic,22,22,0
+INV00777,2025-06-22,North,Punjab,Neha,Manipal,Azithromycin,Antibiotic,197,22,2
+INV00778,2025-09-04,Central,Madhya Pradesh,Rohit,Rainbow,Cefixime,Antibiotic,246,26,2
+INV00779,2025-01-03,North,Punjab,Sneha,Apollo,Paracetamol,Pain Relief,162,6,2
+INV00780,2025-10-31,North,Haryana,Sneha,Apollo,Paracetamol,Pain Relief,88,6,0
+INV00781,2025-04-22,West,Gujarat,Amit,Fortis,Amoxicillin,Antibiotic,222,18,2
+INV00782,2025-07-11,Central,Madhya Pradesh,Neha,Rainbow,Azithromycin,Antibiotic,126,22,2
+INV00783,2025-07-17,South,Tamil Nadu,Priya,Rainbow,Insulin,Diabetes,140,65,8
+INV00784,2025-07-09,West,Rajasthan,Amit,Medanta,Cefixime,Antibiotic,149,26,8
+INV00785,2025-02-15,East,West Bengal,Vikram,Manipal,Azithromycin,Antibiotic,20,22,0
+INV00786,2025-09-24,West,Rajasthan,Neha,Medanta,Azithromycin,Antibiotic,59,22,8
+INV00787,2025-05-21,East,Bihar,Neha,Max,Paracetamol,Pain Relief,41,6,2
+INV00788,2025-11-15,Central,Madhya Pradesh,Vikram,AIIMS,Amlodipine,Cardiac,105,16,0
+INV00789,2025-12-04,Central,Chhattisgarh,Amit,Max,Vitamin D3,Supplements,72,10,10
+INV00790,2025-03-23,South,Karnataka,Neha,Apollo,Amoxicillin,Antibiotic,73,18,2
+INV00791,2025-10-06,West,Gujarat,Sneha,Narayana,Metformin,Diabetes,31,14,2
+INV00792,2025-03-22,East,Bihar,Priya,Rainbow,Vitamin D3,Supplements,64,10,5
+INV00793,2025-07-03,West,Maharashtra,Amit,Apollo,Azithromycin,Antibiotic,195,22,2
+INV00794,2025-02-02,West,Gujarat,Amit,AIIMS,Metformin,Diabetes,193,14,0
+INV00795,2025-04-28,North,Delhi,Karan,Manipal,Insulin,Diabetes,123,65,5
+INV00796,2025-08-06,East,Odisha,Rohit,Medanta,Amlodipine,Cardiac,10,16,8
+INV00797,2025-06-08,West,Maharashtra,Amit,Rainbow,Metformin,Diabetes,165,14,2
+INV00798,2025-08-14,South,Karnataka,Priya,Apollo,Amlodipine,Cardiac,201,16,8
+INV00799,2025-08-26,East,Odisha,Amit,Max,Insulin,Diabetes,209,65,0
+INV00800,2025-05-07,Central,Uttar Pradesh,Neha,Max,Atorvastatin,Cardiac,47,28,5
+INV00801,2025-04-13,North,Haryana,Rahul,Narayana,Vitamin D3,Supplements,220,10,0
+INV00802,2025-06-01,North,Punjab,Priya,Max,Amoxicillin,Antibiotic,42,18,10
+INV00803,2025-12-08,North,Delhi,Rohit,Medanta,Cefixime,Antibiotic,109,26,2
+INV00804,2025-08-01,North,Haryana,Sneha,Narayana,Vitamin D3,Supplements,242,10,5
+INV00805,2025-08-07,North,Delhi,Neha,AIIMS,Atorvastatin,Cardiac,115,28,0
+INV00806,2025-07-30,South,Tamil Nadu,Sneha,Apollo,Paracetamol,Pain Relief,218,6,10
+INV00807,2025-09-25,East,Odisha,Rohit,Manipal,Vitamin D3,Supplements,124,10,5
+INV00808,2025-08-08,Central,Uttar Pradesh,Priya,Rainbow,Metformin,Diabetes,162,14,5
+INV00809,2025-04-03,East,West Bengal,Neha,AIIMS,Amoxicillin,Antibiotic,156,18,0
+INV00810,2025-05-24,North,Punjab,Rohit,Manipal,Metformin,Diabetes,98,14,8
+INV00811,2025-11-08,North,Punjab,Karan,Fortis,Cefixime,Antibiotic,139,26,2
+INV00812,2025-03-16,North,Punjab,Karan,AIIMS,Paracetamol,Pain Relief,104,6,5
+INV00813,2025-07-21,East,Odisha,Sneha,Apollo,Paracetamol,Pain Relief,248,6,10
+INV00814,2025-03-31,Central,Chhattisgarh,Priya,Fortis,Paracetamol,Pain Relief,133,6,2
+INV00815,2025-02-12,South,Tamil Nadu,Rohit,Rainbow,Pantoprazole,Gastro,225,12,10
+INV00816,2025-10-16,Central,Madhya Pradesh,Sneha,Narayana,Amlodipine,Cardiac,97,16,0
+INV00817,2025-04-29,West,Maharashtra,Amit,Rainbow,Paracetamol,Pain Relief,120,6,5
+INV00818,2025-04-08,North,Haryana,Sneha,Fortis,Cefixime,Antibiotic,94,26,5
+INV00819,2025-04-22,West,Gujarat,Karan,Narayana,Azithromycin,Antibiotic,127,22,8
+INV00820,2025-12-05,East,Bihar,Karan,Max,Paracetamol,Pain Relief,185,6,2
+INV00821,2025-12-26,West,Rajasthan,Amit,Manipal,Amoxicillin,Antibiotic,144,18,10
+INV00822,2025-07-13,South,Telangana,Vikram,Narayana,Vitamin D3,Supplements,113,10,2
+INV00823,2025-07-17,West,Rajasthan,Amit,Rainbow,Atorvastatin,Cardiac,19,28,5
+INV00824,2025-05-29,Central,Madhya Pradesh,Sneha,Manipal,Cefixime,Antibiotic,16,26,10
+INV00825,2025-12-06,North,Punjab,Amit,Max,Vitamin D3,Supplements,116,10,2
+INV00826,2025-08-16,West,Gujarat,Neha,Apollo,Azithromycin,Antibiotic,86,22,10
+INV00827,2025-07-11,East,West Bengal,Vikram,Medanta,Pantoprazole,Gastro,100,12,10
+INV00828,2025-04-13,Central,Uttar Pradesh,Neha,Max,Metformin,Diabetes,241,14,5
+INV00829,2025-10-31,Central,Chhattisgarh,Karan,Max,Atorvastatin,Cardiac,65,28,0
+INV00830,2025-04-06,East,Odisha,Sneha,Max,Azithromycin,Antibiotic,221,22,0
+INV00831,2025-11-01,East,Odisha,Neha,Manipal,Paracetamol,Pain Relief,56,6,2
+INV00832,2025-06-01,South,Telangana,Neha,AIIMS,Metformin,Diabetes,190,14,8
+INV00833,2025-10-06,South,Karnataka,Amit,Medanta,Metformin,Diabetes,227,14,0
+INV00834,2025-08-16,South,Karnataka,Amit,Rainbow,Cefixime,Antibiotic,58,26,5
+INV00835,2025-03-03,West,Gujarat,Vikram,Narayana,Cefixime,Antibiotic,52,26,5
+INV00836,2025-04-21,Central,Madhya Pradesh,Amit,Max,Amlodipine,Cardiac,44,16,0
+INV00837,2025-12-02,Central,Chhattisgarh,Rohit,Apollo,Cefixime,Antibiotic,33,26,10
+INV00838,2025-04-07,West,Maharashtra,Vikram,Apollo,Vitamin D3,Supplements,135,10,10
+INV00839,2025-08-17,East,Odisha,Vikram,Max,Paracetamol,Pain Relief,179,6,5
+INV00840,2025-06-26,North,Delhi,Priya,AIIMS,Amlodipine,Cardiac,98,16,2
+INV00841,2025-04-02,Central,Chhattisgarh,Priya,Apollo,Insulin,Diabetes,177,65,8
+INV00842,2025-09-12,East,West Bengal,Neha,Narayana,Amoxicillin,Antibiotic,171,18,2
+INV00843,2025-06-11,Central,Madhya Pradesh,Rahul,Manipal,Amoxicillin,Antibiotic,19,18,0
+INV00844,2025-12-27,West,Gujarat,Rohit,Max,Amlodipine,Cardiac,227,16,2
+INV00845,2025-08-18,North,Delhi,Neha,Manipal,Pantoprazole,Gastro,44,12,5
+INV00846,2025-11-08,North,Punjab,Neha,Manipal,Insulin,Diabetes,148,65,8
+INV00847,2025-03-30,East,West Bengal,Priya,Fortis,Vitamin D3,Supplements,161,10,8
+INV00848,2025-05-17,East,West Bengal,Neha,Manipal,Azithromycin,Antibiotic,189,22,10
+INV00849,2025-11-28,East,Odisha,Karan,Apollo,Amoxicillin,Antibiotic,124,18,0
+INV00850,2025-12-06,Central,Madhya Pradesh,Vikram,Max,Metformin,Diabetes,19,14,5
+INV00851,2025-05-12,East,Bihar,Neha,AIIMS,Amoxicillin,Antibiotic,153,18,5
+INV00852,2025-06-06,West,Rajasthan,Sneha,Rainbow,Amoxicillin,Antibiotic,52,18,8
+INV00853,2025-11-25,East,West Bengal,Neha,Fortis,Metformin,Diabetes,212,14,0
+INV00854,2025-12-24,Central,Chhattisgarh,Neha,Narayana,Amlodipine,Cardiac,60,16,2
+INV00855,2025-05-24,Central,Uttar Pradesh,Amit,Apollo,Amlodipine,Cardiac,174,16,8
+INV00856,2025-03-04,South,Tamil Nadu,Neha,Fortis,Vitamin D3,Supplements,10,10,8
+INV00857,2025-07-17,East,Bihar,Rahul,Rainbow,Cefixime,Antibiotic,248,26,0
+INV00858,2025-12-14,East,Odisha,Neha,Narayana,Pantoprazole,Gastro,76,12,8
+INV00859,2025-04-24,North,Delhi,Priya,Rainbow,Pantoprazole,Gastro,234,12,5
+INV00860,2025-10-04,North,Haryana,Priya,Fortis,Paracetamol,Pain Relief,61,6,2
+INV00861,2025-09-18,West,Rajasthan,Karan,AIIMS,Azithromycin,Antibiotic,138,22,0
+INV00862,2025-02-25,West,Rajasthan,Rohit,Fortis,Paracetamol,Pain Relief,172,6,5
+INV00863,2025-08-21,Central,Uttar Pradesh,Vikram,Narayana,Azithromycin,Antibiotic,248,22,2
+INV00864,2025-02-21,Central,Madhya Pradesh,Sneha,Manipal,Pantoprazole,Gastro,249,12,5
+INV00865,2025-07-25,South,Tamil Nadu,Karan,Apollo,Cefixime,Antibiotic,131,26,10
+INV00866,2025-03-27,South,Karnataka,Sneha,AIIMS,Azithromycin,Antibiotic,69,22,10
+INV00867,2025-12-05,South,Karnataka,Amit,Max,Azithromycin,Antibiotic,153,22,0
+INV00868,2025-08-27,West,Maharashtra,Rahul,Max,Paracetamol,Pain Relief,119,6,2
+INV00869,2025-11-09,Central,Chhattisgarh,Rahul,Max,Cefixime,Antibiotic,241,26,5
+INV00870,2025-04-20,North,Delhi,Rahul,Max,Vitamin D3,Supplements,232,10,5
+INV00871,2025-04-06,South,Karnataka,Priya,Manipal,Insulin,Diabetes,158,65,0
+INV00872,2025-06-09,West,Maharashtra,Karan,AIIMS,Azithromycin,Antibiotic,247,22,2
+INV00873,2025-11-09,South,Karnataka,Vikram,Narayana,Cefixime,Antibiotic,115,26,0
+INV00874,2025-06-19,East,Odisha,Vikram,Rainbow,Metformin,Diabetes,142,14,5
+INV00875,2025-07-31,South,Karnataka,Priya,Fortis,Metformin,Diabetes,163,14,10
+INV00876,2025-11-10,West,Maharashtra,Neha,Fortis,Vitamin D3,Supplements,21,10,10
+INV00877,2025-07-20,Central,Chhattisgarh,Rohit,Medanta,Insulin,Diabetes,19,65,0
+INV00878,2025-01-01,Central,Chhattisgarh,Sneha,Rainbow,Atorvastatin,Cardiac,212,28,2
+INV00879,2025-11-10,West,Gujarat,Neha,Apollo,Vitamin D3,Supplements,112,10,0
+INV00880,2025-10-08,North,Haryana,Neha,Fortis,Atorvastatin,Cardiac,241,28,5
+INV00881,2025-03-30,East,Odisha,Neha,Manipal,Amoxicillin,Antibiotic,92,18,10
+INV00882,2025-06-28,Central,Chhattisgarh,Neha,Rainbow,Atorvastatin,Cardiac,175,28,2
+INV00883,2025-06-15,West,Rajasthan,Rohit,AIIMS,Amoxicillin,Antibiotic,87,18,2
+INV00884,2025-12-13,West,Rajasthan,Neha,Fortis,Atorvastatin,Cardiac,184,28,0
+INV00885,2025-10-18,Central,Chhattisgarh,Priya,Medanta,Cefixime,Antibiotic,51,26,0
+INV00886,2025-03-10,East,Odisha,Priya,Max,Amlodipine,Cardiac,77,16,5
+INV00887,2025-06-26,South,Karnataka,Priya,Max,Vitamin D3,Supplements,129,10,10
+INV00888,2025-04-12,East,Odisha,Neha,Apollo,Paracetamol,Pain Relief,57,6,8
+INV00889,2025-02-24,East,Odisha,Rahul,Apollo,Vitamin D3,Supplements,97,10,5
+INV00890,2025-09-07,West,Rajasthan,Vikram,Manipal,Cefixime,Antibiotic,204,26,0
+INV00891,2025-10-02,South,Telangana,Amit,Manipal,Insulin,Diabetes,89,65,10
+INV00892,2025-04-29,North,Delhi,Neha,Narayana,Paracetamol,Pain Relief,76,6,2
+INV00893,2025-08-16,South,Tamil Nadu,Vikram,AIIMS,Amlodipine,Cardiac,178,16,0
+INV00894,2025-03-02,South,Karnataka,Priya,Max,Paracetamol,Pain Relief,161,6,0
+INV00895,2025-09-12,West,Rajasthan,Priya,Fortis,Metformin,Diabetes,159,14,2
+INV00896,2025-08-12,East,Bihar,Amit,AIIMS,Atorvastatin,Cardiac,78,28,2
+INV00897,2025-09-18,West,Gujarat,Karan,Max,Amoxicillin,Antibiotic,158,18,10
+INV00898,2025-10-17,North,Punjab,Rohit,Fortis,Atorvastatin,Cardiac,42,28,0
+INV00899,2025-12-24,East,West Bengal,Sneha,Apollo,Cefixime,Antibiotic,40,26,5
+INV00900,2025-12-13,South,Telangana,Karan,Narayana,Azithromycin,Antibiotic,51,22,2
+INV00901,2025-07-09,East,Odisha,Rahul,Manipal,Azithromycin,Antibiotic,63,22,8
+INV00902,2025-08-28,West,Rajasthan,Sneha,Narayana,Paracetamol,Pain Relief,101,6,2
+INV00903,2025-07-30,East,West Bengal,Priya,Medanta,Atorvastatin,Cardiac,137,28,0
+INV00904,2025-08-01,North,Haryana,Sneha,Fortis,Paracetamol,Pain Relief,223,6,2
+INV00905,2025-09-24,West,Rajasthan,Rohit,Fortis,Azithromycin,Antibiotic,78,22,0
+INV00906,2025-02-23,East,West Bengal,Karan,Narayana,Insulin,Diabetes,54,65,2
+INV00907,2025-12-24,East,Odisha,Amit,Manipal,Vitamin D3,Supplements,201,10,5
+INV00908,2025-02-20,North,Haryana,Rahul,Rainbow,Azithromycin,Antibiotic,205,22,10
+INV00909,2025-02-21,South,Telangana,Rohit,Narayana,Amlodipine,Cardiac,31,16,0
+INV00910,2025-10-17,North,Haryana,Karan,Manipal,Azithromycin,Antibiotic,224,22,0
+INV00911,2025-06-29,South,Telangana,Priya,AIIMS,Atorvastatin,Cardiac,208,28,5
+INV00912,2025-05-04,West,Rajasthan,Vikram,Narayana,Amlodipine,Cardiac,146,16,2
+INV00913,2025-01-03,North,Delhi,Priya,Medanta,Azithromycin,Antibiotic,173,22,5
+INV00914,2025-02-28,West,Maharashtra,Amit,Medanta,Atorvastatin,Cardiac,99,28,2
+INV00915,2025-07-06,North,Haryana,Rohit,Rainbow,Azithromycin,Antibiotic,164,22,8
+INV00916,2025-02-28,Central,Madhya Pradesh,Priya,Narayana,Insulin,Diabetes,107,65,0
+INV00917,2025-01-17,North,Punjab,Priya,AIIMS,Insulin,Diabetes,250,65,10
+INV00918,2025-07-20,Central,Chhattisgarh,Vikram,Narayana,Azithromycin,Antibiotic,11,22,8
+INV00919,2025-03-04,North,Delhi,Sneha,Max,Pantoprazole,Gastro,216,12,5
+INV00920,2025-04-14,Central,Madhya Pradesh,Vikram,Medanta,Vitamin D3,Supplements,94,10,8
+INV00921,2025-11-28,North,Delhi,Neha,Rainbow,Paracetamol,Pain Relief,142,6,10
+INV00922,2025-08-20,West,Maharashtra,Rahul,Fortis,Azithromycin,Antibiotic,184,22,5
+INV00923,2025-12-04,South,Tamil Nadu,Amit,Narayana,Azithromycin,Antibiotic,184,22,2
+INV00924,2025-05-05,Central,Madhya Pradesh,Rohit,Manipal,Cefixime,Antibiotic,40,26,5
+INV00925,2025-11-17,North,Haryana,Vikram,Fortis,Amoxicillin,Antibiotic,56,18,2
+INV00926,2025-08-11,South,Tamil Nadu,Sneha,AIIMS,Vitamin D3,Supplements,159,10,10
+INV00927,2025-12-07,East,Odisha,Sneha,Apollo,Pantoprazole,Gastro,150,12,5
+INV00928,2025-06-14,South,Tamil Nadu,Rahul,Apollo,Vitamin D3,Supplements,107,10,2
+INV00929,2025-04-11,North,Delhi,Vikram,Fortis,Amoxicillin,Antibiotic,95,18,0
+INV00930,2025-01-25,North,Haryana,Rahul,Apollo,Pantoprazole,Gastro,96,12,10
+INV00931,2025-09-03,East,Odisha,Rohit,Rainbow,Paracetamol,Pain Relief,198,6,2
+INV00932,2025-06-26,West,Gujarat,Karan,Medanta,Cefixime,Antibiotic,199,26,0
+INV00933,2025-03-07,West,Rajasthan,Karan,Apollo,Metformin,Diabetes,55,14,10
+INV00934,2025-04-04,East,Odisha,Karan,AIIMS,Amoxicillin,Antibiotic,19,18,10
+INV00935,2025-03-27,North,Haryana,Vikram,Medanta,Amoxicillin,Antibiotic,53,18,0
+INV00936,2025-06-02,North,Haryana,Neha,Rainbow,Insulin,Diabetes,119,65,0
+INV00937,2025-12-04,North,Punjab,Vikram,Manipal,Pantoprazole,Gastro,234,12,0
+INV00938,2025-07-16,West,Rajasthan,Rohit,Rainbow,Amlodipine,Cardiac,148,16,0
+INV00939,2025-05-12,East,Odisha,Karan,Manipal,Insulin,Diabetes,233,65,10
+INV00940,2025-07-19,East,West Bengal,Karan,Rainbow,Amoxicillin,Antibiotic,135,18,10
+INV00941,2025-12-27,South,Tamil Nadu,Karan,Max,Metformin,Diabetes,186,14,10
+INV00942,2025-02-24,North,Haryana,Karan,Apollo,Amoxicillin,Antibiotic,18,18,8
+INV00943,2025-07-07,North,Delhi,Karan,Fortis,Paracetamol,Pain Relief,87,6,8
+INV00944,2025-12-25,Central,Uttar Pradesh,Karan,Max,Metformin,Diabetes,104,14,2
+INV00945,2025-07-17,North,Haryana,Rahul,Apollo,Pantoprazole,Gastro,199,12,8
+INV00946,2025-05-01,East,Odisha,Vikram,Max,Pantoprazole,Gastro,116,12,5
+INV00947,2025-05-19,East,West Bengal,Priya,Fortis,Azithromycin,Antibiotic,219,22,2
+INV00948,2025-03-03,North,Punjab,Rahul,Narayana,Amlodipine,Cardiac,46,16,0
+INV00949,2025-06-13,South,Tamil Nadu,Rahul,Rainbow,Atorvastatin,Cardiac,244,28,10
+INV00950,2025-08-28,East,Bihar,Sneha,Max,Pantoprazole,Gastro,26,12,8
+INV00951,2025-05-12,South,Tamil Nadu,Sneha,AIIMS,Pantoprazole,Gastro,77,12,0
+INV00952,2025-01-16,East,Bihar,Rohit,Max,Pantoprazole,Gastro,111,12,8
+INV00953,2025-04-15,North,Haryana,Priya,Rainbow,Azithromycin,Antibiotic,229,22,2
+INV00954,2025-03-22,North,Haryana,Karan,AIIMS,Amlodipine,Cardiac,154,16,2
+INV00955,2025-11-28,East,Odisha,Sneha,Manipal,Azithromycin,Antibiotic,228,22,2
+INV00956,2025-02-16,North,Delhi,Vikram,Rainbow,Amlodipine,Cardiac,126,16,10
+INV00957,2025-02-14,Central,Chhattisgarh,Vikram,Fortis,Azithromycin,Antibiotic,232,22,2
+INV00958,2025-09-01,East,Odisha,Amit,Fortis,Vitamin D3,Supplements,124,10,0
+INV00959,2025-03-30,East,West Bengal,Rahul,AIIMS,Cefixime,Antibiotic,147,26,2
+INV00960,2025-02-20,North,Punjab,Karan,Apollo,Cefixime,Antibiotic,240,26,0
+INV00961,2025-01-25,South,Telangana,Amit,Narayana,Vitamin D3,Supplements,246,10,0
+INV00962,2025-06-17,South,Karnataka,Rahul,AIIMS,Amlodipine,Cardiac,37,16,8
+INV00963,2025-05-31,West,Rajasthan,Sneha,Fortis,Insulin,Diabetes,55,65,2
+INV00964,2025-06-01,South,Tamil Nadu,Neha,Apollo,Vitamin D3,Supplements,132,10,5
+INV00965,2025-06-05,West,Maharashtra,Rahul,Manipal,Vitamin D3,Supplements,120,10,10
+INV00966,2025-01-20,South,Tamil Nadu,Rahul,Apollo,Paracetamol,Pain Relief,146,6,5
+INV00967,2025-02-08,Central,Chhattisgarh,Neha,AIIMS,Pantoprazole,Gastro,47,12,8
+INV00968,2025-10-10,North,Haryana,Karan,Apollo,Atorvastatin,Cardiac,94,28,5
+INV00969,2025-12-29,East,West Bengal,Neha,AIIMS,Vitamin D3,Supplements,112,10,5
+INV00970,2025-04-01,West,Rajasthan,Rahul,Medanta,Cefixime,Antibiotic,209,26,0
+INV00971,2025-06-17,West,Maharashtra,Karan,Narayana,Vitamin D3,Supplements,137,10,8
+INV00972,2025-05-07,East,Odisha,Rohit,AIIMS,Paracetamol,Pain Relief,119,6,8
+INV00973,2025-08-17,South,Telangana,Vikram,AIIMS,Pantoprazole,Gastro,163,12,0
+INV00974,2025-09-21,East,Bihar,Karan,Fortis,Cefixime,Antibiotic,207,26,0
+INV00975,2025-10-26,Central,Madhya Pradesh,Rahul,Medanta,Cefixime,Antibiotic,133,26,2
+INV00976,2025-07-15,South,Karnataka,Rohit,Medanta,Azithromycin,Antibiotic,169,22,5
+INV00977,2025-07-01,Central,Madhya Pradesh,Rohit,Fortis,Cefixime,Antibiotic,45,26,0
+INV00978,2025-05-02,East,West Bengal,Vikram,Medanta,Amlodipine,Cardiac,172,16,5
+INV00979,2025-05-01,East,Bihar,Rahul,Medanta,Metformin,Diabetes,148,14,5
+INV00980,2025-11-19,Central,Chhattisgarh,Karan,Manipal,Vitamin D3,Supplements,173,10,8
+INV00981,2025-12-20,West,Maharashtra,Rahul,Max,Azithromycin,Antibiotic,188,22,8
+INV00982,2025-08-25,South,Tamil Nadu,Neha,Fortis,Pantoprazole,Gastro,155,12,5
+INV00983,2025-05-11,South,Karnataka,Rahul,Medanta,Insulin,Diabetes,163,65,0
+INV00984,2025-11-09,South,Telangana,Sneha,Narayana,Paracetamol,Pain Relief,85,6,8
+INV00985,2025-05-05,Central,Madhya Pradesh,Neha,Fortis,Metformin,Diabetes,220,14,2
+INV00986,2025-08-07,South,Tamil Nadu,Sneha,AIIMS,Amlodipine,Cardiac,90,16,8
+INV00987,2025-04-26,North,Punjab,Neha,Narayana,Vitamin D3,Supplements,233,10,10
+INV00988,2025-02-20,Central,Uttar Pradesh,Sneha,Medanta,Cefixime,Antibiotic,167,26,2
+INV00989,2025-04-02,South,Telangana,Amit,Medanta,Cefixime,Antibiotic,68,26,0
+INV00990,2025-03-19,South,Karnataka,Karan,Fortis,Azithromycin,Antibiotic,128,22,2
+INV00991,2025-07-10,North,Punjab,Vikram,Manipal,Paracetamol,Pain Relief,20,6,5
+INV00992,2025-01-22,East,West Bengal,Rahul,Medanta,Pantoprazole,Gastro,222,12,10
+INV00993,2025-03-21,West,Rajasthan,Vikram,Narayana,Insulin,Diabetes,250,65,2
+INV00994,2025-10-30,East,Bihar,Neha,Max,Amlodipine,Cardiac,238,16,8
+INV00995,2025-01-05,Central,Madhya Pradesh,Amit,Apollo,Insulin,Diabetes,19,65,0
+INV00996,2025-06-25,East,West Bengal,Karan,Medanta,Metformin,Diabetes,98,14,10
+INV00997,2025-02-16,Central,Chhattisgarh,Sneha,Apollo,Paracetamol,Pain Relief,203,6,10
+INV00998,2025-08-03,East,West Bengal,Neha,Apollo,Insulin,Diabetes,161,65,2
+INV00999,2025-11-24,West,Maharashtra,Priya,Fortis,Atorvastatin,Cardiac,107,28,10
+INV01000,2025-11-10,East,Odisha,Rohit,Manipal,Atorvastatin,Cardiac,65,28,0

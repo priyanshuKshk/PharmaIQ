@@ -13,8 +13,10 @@ import RevenueChart from "../components/dashboard/RevenueChart";
 import RegionChart from "../components/dashboard/RegionChart";
 import MedicineChart from "../components/dashboard/MedicineChart";
 import { useEffect, useState } from "react";
+import AIInsights from "../components/dashboard/AIInsights";
 export default function Dashboard() {
     const [data, setData] = useState(null);
+    const [open, setOpen] = useState(false);
     useEffect(() => {
   api.get("/analytics")
     .then((res) => setData(res.data))
@@ -30,11 +32,16 @@ if (!data) {
   return (
     <div className="flex bg-slate-950">
 
-      <Sidebar />
+    <Sidebar
+    open={open}
+    setOpen={setOpen}
+/>
 
-      <div className="flex-1">
+<div className="flex-1 lg:ml-0">
 
-        <Header />
+    <Header
+        setOpen={setOpen}
+    />
 
         <main className="p-8 bg-slate-950 min-h-screen">
 
@@ -48,12 +55,12 @@ if (!data) {
 
     <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mt-10">
 
-        <KPICard
+<KPICard
     title="Total Revenue"
     value={`₹${data.summary.total_revenue.toLocaleString()}`}
+    change={`${data.summary.revenue_growth}%`}
     icon={DollarSign}
     color="bg-blue-600"
-    change="+12.4%"
 />
 
 <KPICard
@@ -95,7 +102,9 @@ if (!data) {
   <MedicineChart data={data.medicine_sales} />
 </ChartCard>
 
-
+<ChartCard title="🤖 AI Insights">
+    <AIInsights />
+</ChartCard>
 
     </div>
 
