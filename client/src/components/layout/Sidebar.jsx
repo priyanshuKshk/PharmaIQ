@@ -16,9 +16,9 @@ const menu = [
   { title: "Upload Data", icon: Upload, path: "/upload" },
   { title: "Analytics", icon: BarChart3, path: "/analytics" },
   { title: "AI Insights", icon: BrainCircuit, path: "/ai" },
-  { title: "Forecast", icon: TrendingUp, path: "/forecast" },
-  { title: "Reports", icon: FileSpreadsheet, path: "/reports" },
-  { title: "Settings", icon: Settings, path: "/settings" },
+  // { title: "Forecast", icon: TrendingUp, path: "/forecast" },
+  // { title: "Reports", icon: FileSpreadsheet, path: "/reports" },
+  // { title: "Settings", icon: Settings, path: "/settings" },
 ];
 
 export default function Sidebar({ open, setOpen }) {
